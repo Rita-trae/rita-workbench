@@ -2,17 +2,12 @@
   "platform": "bilibili",
   "name": "B站",
   "emoji": "📺",
-  "updated_at": "2026-11-29T01:46:02+08:00",
+  "updated_at": "2026-11-29T07:32:52+08:00",
   "data": [
     {
-      "title": "UP主称粉丝用AI推进哥德巴赫猜想",
-      "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E7%A7%B0%E7%B2%89%E4%B8%9D%E7%94%A8AI%E6%8E%A8%E8%BF%9B%E5%93%A5%E5%BE%B7%E5%B7%B4%E8%B5%AB%E7%8C%9C%E6%83%B3",
-      "hot_value": 284525
-    },
-    {
-      "title": "谁是S17最适合BLG的AD",
-      "link": "https://search.bilibili.com/all?keyword=%E8%B0%81%E6%98%AFS17%E6%9C%80%E9%80%82%E5%90%88BLG%E7%9A%84AD",
-      "hot_value": 284509
+      "title": "LOL 休赛期一起跳舞",
+      "link": "https://search.bilibili.com/all?keyword=LOL%20%E4%BC%91%E8%B5%9B%E6%9C%9F%E4%B8%80%E8%B5%B7%E8%B7%B3%E8%88%9E",
+      "hot_value": 284431
     },
     {
       "title": "湖人输球能怪东契奇吗",
@@ -20,19 +15,19 @@
       "hot_value": 284526
     },
     {
+      "title": "国考政治理论冲刺最后35题",
+      "link": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E8%80%83%E6%94%BF%E6%B2%BB%E7%90%86%E8%AE%BA%E5%86%B2%E5%88%BA%E6%9C%80%E5%90%8E35%E9%A2%98",
+      "hot_value": 284454
+    },
+    {
       "title": "欧盟特别峰会为何分歧明显",
       "link": "https://search.bilibili.com/all?keyword=%E6%AC%A7%E7%9B%9F%E7%89%B9%E5%88%AB%E5%B3%B0%E4%BC%9A%E4%B8%BA%E4%BD%95%E5%88%86%E6%AD%A7%E6%98%8E%E6%98%BE",
       "hot_value": 284503
     },
     {
-      "title": "LOL 休赛期一起跳舞",
-      "link": "https://search.bilibili.com/all?keyword=LOL%20%E4%BC%91%E8%B5%9B%E6%9C%9F%E4%B8%80%E8%B5%B7%E8%B7%B3%E8%88%9E",
-      "hot_value": 284431
-    },
-    {
-      "title": "巴拉拉东北魔仙",
-      "link": "https://search.bilibili.com/all?keyword=%E5%B7%B4%E6%8B%89%E6%8B%89%E4%B8%9C%E5%8C%97%E9%AD%94%E4%BB%99",
-      "hot_value": 284451
+      "title": "GTA6中1000种折磨NPC的办法",
+      "link": "https://search.bilibili.com/all?keyword=GTA6%E4%B8%AD1000%E7%A7%8D%E6%8A%98%E7%A3%A8NPC%E7%9A%84%E5%8A%9E%E6%B3%95",
+      "hot_value": 284480
     },
     {
       "title": "画地为牢的原片有多烧心",
@@ -40,64 +35,24 @@
       "hot_value": 284507
     },
     {
-      "title": "英伟达因挖矿赔偿2.9亿美元",
-      "link": "https://search.bilibili.com/all?keyword=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%A0%E6%8C%96%E7%9F%BF%E8%B5%94%E5%81%BF2.9%E4%BA%BF%E7%BE%8E%E5%85%83",
-      "hot_value": 284524
-    },
-    {
-      "title": "UP主被赞达亚造型师点评穿搭",
-      "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E8%A2%AB%E8%B5%9E%E8%BE%BE%E4%BA%9A%E9%80%A0%E5%9E%8B%E5%B8%88%E7%82%B9%E8%AF%84%E7%A9%BF%E6%90%AD",
-      "hot_value": 284508
-    },
-    {
       "title": "UP主把粉丝评论做成游戏",
       "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E6%8A%8A%E7%B2%89%E4%B8%9D%E8%AF%84%E8%AE%BA%E5%81%9A%E6%88%90%E6%B8%B8%E6%88%8F",
       "hot_value": 284486
     },
     {
-      "title": "下一个是谁7大决战",
-      "link": "https://search.bilibili.com/all?keyword=%E4%B8%8B%E4%B8%80%E4%B8%AA%E6%98%AF%E8%B0%817%E5%A4%A7%E5%86%B3%E6%88%98",
-      "hot_value": 284344
+      "title": "英伟达因挖矿赔偿2.9亿美元",
+      "link": "https://search.bilibili.com/all?keyword=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%A0%E6%8C%96%E7%9F%BF%E8%B5%94%E5%81%BF2.9%E4%BA%BF%E7%BE%8E%E5%85%83",
+      "hot_value": 284524
     },
     {
-      "title": "Spirit新加坡Major专属战歌",
-      "link": "https://search.bilibili.com/all?keyword=Spirit%E6%96%B0%E5%8A%A0%E5%9D%A1Major%E4%B8%93%E5%B1%9E%E6%88%98%E6%AD%8C",
-      "hot_value": 284453
+      "title": "UP主称粉丝用AI推进哥德巴赫猜想",
+      "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E7%A7%B0%E7%B2%89%E4%B8%9D%E7%94%A8AI%E6%8E%A8%E8%BF%9B%E5%93%A5%E5%BE%B7%E5%B7%B4%E8%B5%AB%E7%8C%9C%E6%83%B3",
+      "hot_value": 284525
     },
     {
-      "title": "三角洲行动烽火世界杯",
-      "link": "https://search.bilibili.com/all?keyword=%E4%B8%89%E8%A7%92%E6%B4%B2%E8%A1%8C%E5%8A%A8%E7%83%BD%E7%81%AB%E4%B8%96%E7%95%8C%E6%9D%AF",
-      "hot_value": 284459
-    },
-    {
-      "title": "弹丸论破超高校级的绝望舞步",
-      "link": "https://search.bilibili.com/all?keyword=%E5%BC%B9%E4%B8%B8%E8%AE%BA%E7%A0%B4%E8%B6%85%E9%AB%98%E6%A0%A1%E7%BA%A7%E7%9A%84%E7%BB%9D%E6%9C%9B%E8%88%9E%E6%AD%A5",
-      "hot_value": 284360
-    },
-    {
-      "title": "挑战在罪恶都市做好人好事",
-      "link": "https://search.bilibili.com/all?keyword=%E6%8C%91%E6%88%98%E5%9C%A8%E7%BD%AA%E6%81%B6%E9%83%BD%E5%B8%82%E5%81%9A%E5%A5%BD%E4%BA%BA%E5%A5%BD%E4%BA%8B",
-      "hot_value": 284447
-    },
-    {
-      "title": "拉宏桑即将走出哈萨克斯坦",
-      "link": "https://search.bilibili.com/all?keyword=%E6%8B%89%E5%AE%8F%E6%A1%91%E5%8D%B3%E5%B0%86%E8%B5%B0%E5%87%BA%E5%93%88%E8%90%A8%E5%85%8B%E6%96%AF%E5%9D%A6",
-      "hot_value": 284457
-    },
-    {
-      "title": "绝区零挽昼动画短片",
-      "link": "https://search.bilibili.com/all?keyword=%E7%BB%9D%E5%8C%BA%E9%9B%B6%E6%8C%BD%E6%98%BC%E5%8A%A8%E7%94%BB%E7%9F%AD%E7%89%87",
-      "hot_value": 284274
-    },
-    {
-      "title": "欢迎来龙餐馆B站上线",
-      "link": "https://search.bilibili.com/all?keyword=%E6%AC%A2%E8%BF%8E%E6%9D%A5%E9%BE%99%E9%A4%90%E9%A6%86B%E7%AB%99%E4%B8%8A%E7%BA%BF",
-      "hot_value": 284252
-    },
-    {
-      "title": "绝区零挽昼EP",
-      "link": "https://search.bilibili.com/all?keyword=%E7%BB%9D%E5%8C%BA%E9%9B%B6%E6%8C%BD%E6%98%BCEP",
-      "hot_value": 284512
+      "title": "iPhone Duo各应用适配实测",
+      "link": "https://search.bilibili.com/all?keyword=iPhone%20Duo%E5%90%84%E5%BA%94%E7%94%A8%E9%80%82%E9%85%8D%E5%AE%9E%E6%B5%8B",
+      "hot_value": 284516
     },
     {
       "title": "Tank曾沛慈记忆是阵阵花香",
@@ -105,19 +60,39 @@
       "hot_value": 284384
     },
     {
-      "title": "韩立",
-      "link": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E7%AB%8B",
-      "hot_value": 284439
-    },
-    {
       "title": "Claude开发搜打撤游戏",
       "link": "https://search.bilibili.com/all?keyword=Claude%E5%BC%80%E5%8F%91%E6%90%9C%E6%89%93%E6%92%A4%E6%B8%B8%E6%88%8F",
       "hot_value": 284370
     },
     {
-      "title": "IVL秋季赛",
-      "link": "https://search.bilibili.com/all?keyword=IVL%E7%A7%8B%E5%AD%A3%E8%B5%9B",
-      "hot_value": 284468
+      "title": "Zeus回归后的T1实力如何",
+      "link": "https://search.bilibili.com/all?keyword=Zeus%E5%9B%9E%E5%BD%92%E5%90%8E%E7%9A%84T1%E5%AE%9E%E5%8A%9B%E5%A6%82%E4%BD%95",
+      "hot_value": 284424
+    },
+    {
+      "title": "令人不爽行为大赏",
+      "link": "https://search.bilibili.com/all?keyword=%E4%BB%A4%E4%BA%BA%E4%B8%8D%E7%88%BD%E8%A1%8C%E4%B8%BA%E5%A4%A7%E8%B5%8F",
+      "hot_value": 284402
+    },
+    {
+      "title": "欢迎来龙餐馆B站上线",
+      "link": "https://search.bilibili.com/all?keyword=%E6%AC%A2%E8%BF%8E%E6%9D%A5%E9%BE%99%E9%A4%90%E9%A6%86B%E7%AB%99%E4%B8%8A%E7%BA%BF",
+      "hot_value": 284252
+    },
+    {
+      "title": "挑战在罪恶都市做好人好事",
+      "link": "https://search.bilibili.com/all?keyword=%E6%8C%91%E6%88%98%E5%9C%A8%E7%BD%AA%E6%81%B6%E9%83%BD%E5%B8%82%E5%81%9A%E5%A5%BD%E4%BA%BA%E5%A5%BD%E4%BA%8B",
+      "hot_value": 284447
+    },
+    {
+      "title": "GTA6口碑符合预期吗",
+      "link": "https://search.bilibili.com/all?keyword=GTA6%E5%8F%A3%E7%A2%91%E7%AC%A6%E5%90%88%E9%A2%84%E6%9C%9F%E5%90%97",
+      "hot_value": 284377
+    },
+    {
+      "title": "绝区零挽昼动画短片",
+      "link": "https://search.bilibili.com/all?keyword=%E7%BB%9D%E5%8C%BA%E9%9B%B6%E6%8C%BD%E6%98%BC%E5%8A%A8%E7%94%BB%E7%9F%AD%E7%89%87",
+      "hot_value": 284274
     },
     {
       "title": "华山最险栈道有多刺激",
@@ -125,14 +100,34 @@
       "hot_value": 284292
     },
     {
+      "title": "拉宏桑即将走出哈萨克斯坦",
+      "link": "https://search.bilibili.com/all?keyword=%E6%8B%89%E5%AE%8F%E6%A1%91%E5%8D%B3%E5%B0%86%E8%B5%B0%E5%87%BA%E5%93%88%E8%90%A8%E5%85%8B%E6%96%AF%E5%9D%A6",
+      "hot_value": 284457
+    },
+    {
+      "title": "韩立",
+      "link": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E7%AB%8B",
+      "hot_value": 284439
+    },
+    {
+      "title": "弹丸论破超高校级的绝望舞步",
+      "link": "https://search.bilibili.com/all?keyword=%E5%BC%B9%E4%B8%B8%E8%AE%BA%E7%A0%B4%E8%B6%85%E9%AB%98%E6%A0%A1%E7%BA%A7%E7%9A%84%E7%BB%9D%E6%9C%9B%E8%88%9E%E6%AD%A5",
+      "hot_value": 284360
+    },
+    {
       "title": "国乙爱的缄默法则首曝PV",
       "link": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%B9%99%E7%88%B1%E7%9A%84%E7%BC%84%E9%BB%98%E6%B3%95%E5%88%99%E9%A6%96%E6%9B%9DPV",
       "hot_value": 284440
     },
     {
-      "title": "厉娜和文吉儿的共同点在哪",
-      "link": "https://search.bilibili.com/all?keyword=%E5%8E%89%E5%A8%9C%E5%92%8C%E6%96%87%E5%90%89%E5%84%BF%E7%9A%84%E5%85%B1%E5%90%8C%E7%82%B9%E5%9C%A8%E5%93%AA",
-      "hot_value": 284461
+      "title": "许飞告密争议能找到答案吗",
+      "link": "https://search.bilibili.com/all?keyword=%E8%AE%B8%E9%A3%9E%E5%91%8A%E5%AF%86%E4%BA%89%E8%AE%AE%E8%83%BD%E6%89%BE%E5%88%B0%E7%AD%94%E6%A1%88%E5%90%97",
+      "hot_value": 284469
+    },
+    {
+      "title": "赖冠霖和赵昭仪聊花少前后",
+      "link": "https://search.bilibili.com/all?keyword=%E8%B5%96%E5%86%A0%E9%9C%96%E5%92%8C%E8%B5%B5%E6%98%AD%E4%BB%AA%E8%81%8A%E8%8A%B1%E5%B0%91%E5%89%8D%E5%90%8E",
+      "hot_value": 284393
     },
     {
       "title": "假如罗永浩和厉娜对质",
@@ -140,9 +135,9 @@
       "hot_value": 284390
     },
     {
-      "title": "rapper法老新歌联动学习强国",
-      "link": "https://search.bilibili.com/all?keyword=rapper%E6%B3%95%E8%80%81%E6%96%B0%E6%AD%8C%E8%81%94%E5%8A%A8%E5%AD%A6%E4%B9%A0%E5%BC%BA%E5%9B%BD",
-      "hot_value": 284296
+      "title": "厉娜和文吉儿的共同点在哪",
+      "link": "https://search.bilibili.com/all?keyword=%E5%8E%89%E5%A8%9C%E5%92%8C%E6%96%87%E5%90%89%E5%84%BF%E7%9A%84%E5%85%B1%E5%90%8C%E7%82%B9%E5%9C%A8%E5%93%AA",
+      "hot_value": 284461
     },
     {
       "title": "绝区零挽昼0-6命实战攻略",
@@ -153,6 +148,11 @@
       "title": "年度悬疑恐游鼹鼠号试玩",
       "link": "https://search.bilibili.com/all?keyword=%E5%B9%B4%E5%BA%A6%E6%82%AC%E7%96%91%E6%81%90%E6%B8%B8%E9%BC%B9%E9%BC%A0%E5%8F%B7%E8%AF%95%E7%8E%A9",
       "hot_value": 284472
+    },
+    {
+      "title": "UP主被赞达亚造型师点评穿搭",
+      "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E8%A2%AB%E8%B5%9E%E8%BE%BE%E4%BA%9A%E9%80%A0%E5%9E%8B%E5%B8%88%E7%82%B9%E8%AF%84%E7%A9%BF%E6%90%AD",
+      "hot_value": 284508
     }
   ]
 }
