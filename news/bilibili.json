@@ -2,7 +2,7 @@
   "platform": "bilibili",
   "name": "B站",
   "emoji": "📺",
-  "updated_at": "2026-12-11T19:44:44+08:00",
+  "updated_at": "2026-12-12T12:34:42+08:00",
   "data": [
     {
       "title": "2026年度热梗盲盒上线",
@@ -10,9 +10,44 @@
       "hot_value": 286587
     },
     {
-      "title": "考前一晚速通四六级",
-      "link": "https://search.bilibili.com/all?keyword=%E8%80%83%E5%89%8D%E4%B8%80%E6%99%9A%E9%80%9F%E9%80%9A%E5%9B%9B%E5%85%AD%E7%BA%A7",
-      "hot_value": 286584
+      "title": "韩立",
+      "link": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E7%AB%8B",
+      "hot_value": 286670
+    },
+    {
+      "title": "汪苏泷喊Bin世一上",
+      "link": "https://search.bilibili.com/all?keyword=%E6%B1%AA%E8%8B%8F%E6%B3%B7%E5%96%8ABin%E4%B8%96%E4%B8%80%E4%B8%8A",
+      "hot_value": 286683
+    },
+    {
+      "title": "内塔尼亚胡还会政治复活吗",
+      "link": "https://search.bilibili.com/all?keyword=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E8%BF%98%E4%BC%9A%E6%94%BF%E6%B2%BB%E5%A4%8D%E6%B4%BB%E5%90%97",
+      "hot_value": 286686
+    },
+    {
+      "title": "文班亚马空砍30分14篮板",
+      "link": "https://search.bilibili.com/all?keyword=%E6%96%87%E7%8F%AD%E4%BA%9A%E9%A9%AC%E7%A9%BA%E7%A0%8D30%E5%88%8614%E7%AF%AE%E6%9D%BF",
+      "hot_value": 286684
+    },
+    {
+      "title": "白银之城灰姑娘角色PV",
+      "link": "https://search.bilibili.com/all?keyword=%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E%E7%81%B0%E5%A7%91%E5%A8%98%E8%A7%92%E8%89%B2PV",
+      "hot_value": 286570
+    },
+    {
+      "title": "绿军胜马刺夺NBA杯冠军",
+      "link": "https://search.bilibili.com/all?keyword=%E7%BB%BF%E5%86%9B%E8%83%9C%E9%A9%AC%E5%88%BA%E5%A4%BANBA%E6%9D%AF%E5%86%A0%E5%86%9B",
+      "hot_value": 286678
+    },
+    {
+      "title": "塔图姆NBA杯MVP",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A1%94%E5%9B%BE%E5%A7%86NBA%E6%9D%AFMVP",
+      "hot_value": 286680
+    },
+    {
+      "title": "胡海泉曾沛慈许飞尤长靖合唱",
+      "link": "https://search.bilibili.com/all?keyword=%E8%83%A1%E6%B5%B7%E6%B3%89%E6%9B%BE%E6%B2%9B%E6%85%88%E8%AE%B8%E9%A3%9E%E5%B0%A4%E9%95%BF%E9%9D%96%E5%90%88%E5%94%B1",
+      "hot_value": 286681
     },
     {
       "title": "羊年拜年纪预约正式启动",
@@ -20,129 +55,14 @@
       "hot_value": 286601
     },
     {
-      "title": "鸣潮年度篇章前瞻",
-      "link": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE%E5%B9%B4%E5%BA%A6%E7%AF%87%E7%AB%A0%E5%89%8D%E7%9E%BB",
-      "hot_value": 247882
+      "title": "星铁无名太空狂想",
+      "link": "https://search.bilibili.com/all?keyword=%E6%98%9F%E9%93%81%E6%97%A0%E5%90%8D%E5%A4%AA%E7%A9%BA%E7%8B%82%E6%83%B3",
+      "hot_value": 286687
     },
     {
-      "title": "考研数学高数最后一课",
-      "link": "https://search.bilibili.com/all?keyword=%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E9%AB%98%E6%95%B0%E6%9C%80%E5%90%8E%E4%B8%80%E8%AF%BE",
-      "hot_value": 286565
-    },
-    {
-      "title": "崩坏星穹铁道新版本前瞻",
-      "link": "https://search.bilibili.com/all?keyword=%E5%B4%A9%E5%9D%8F%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93%E6%96%B0%E7%89%88%E6%9C%AC%E5%89%8D%E7%9E%BB",
-      "hot_value": 286571
-    },
-    {
-      "title": "利维坦深度解析球3片段",
-      "link": "https://search.bilibili.com/all?keyword=%E5%88%A9%E7%BB%B4%E5%9D%A6%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90%E7%90%833%E7%89%87%E6%AE%B5",
-      "hot_value": 286593
-    },
-    {
-      "title": "Vitality THE ONE",
-      "link": "https://search.bilibili.com/all?keyword=Vitality%20THE%20ONE",
-      "hot_value": 286573
-    },
-    {
-      "title": "Bin和Knight汪苏泷演唱会初体验",
-      "link": "https://search.bilibili.com/all?keyword=Bin%E5%92%8CKnight%E6%B1%AA%E8%8B%8F%E6%B3%B7%E6%BC%94%E5%94%B1%E4%BC%9A%E5%88%9D%E4%BD%93%E9%AA%8C",
-      "hot_value": 286580
-    },
-    {
-      "title": "影之刃零获TGA最佳动作游戏",
-      "link": "https://search.bilibili.com/all?keyword=%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6%E8%8E%B7TGA%E6%9C%80%E4%BD%B3%E5%8A%A8%E4%BD%9C%E6%B8%B8%E6%88%8F",
-      "hot_value": 286469
-    },
-    {
-      "title": "镇魂街",
-      "link": "https://search.bilibili.com/all?keyword=%E9%95%87%E9%AD%82%E8%A1%97",
-      "hot_value": 286486
-    },
-    {
-      "title": "WBG ACT",
-      "link": "https://search.bilibili.com/all?keyword=WBG%20ACT",
-      "hot_value": 286579
-    },
-    {
-      "title": "Bin说我不是世一上",
-      "link": "https://search.bilibili.com/all?keyword=Bin%E8%AF%B4%E6%88%91%E4%B8%8D%E6%98%AF%E4%B8%96%E4%B8%80%E4%B8%8A",
-      "hot_value": 286596
-    },
-    {
-      "title": "燕云十六声获TGA最佳移动游戏奖",
-      "link": "https://search.bilibili.com/all?keyword=%E7%87%95%E4%BA%91%E5%8D%81%E5%85%AD%E5%A3%B0%E8%8E%B7TGA%E6%9C%80%E4%BD%B3%E7%A7%BB%E5%8A%A8%E6%B8%B8%E6%88%8F%E5%A5%96",
-      "hot_value": 286487
-    },
-    {
-      "title": "英雄联盟获TGA最佳电竞游戏奖",
-      "link": "https://search.bilibili.com/all?keyword=%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F%E8%8E%B7TGA%E6%9C%80%E4%BD%B3%E7%94%B5%E7%AB%9E%E6%B8%B8%E6%88%8F%E5%A5%96",
-      "hot_value": 286456
-    },
-    {
-      "title": "2233冬日曲",
-      "link": "https://search.bilibili.com/all?keyword=2233%E5%86%AC%E6%97%A5%E6%9B%B2",
-      "hot_value": 286519
-    },
-    {
-      "title": "刘力扬成许飞厉娜最佳嘴替",
-      "link": "https://search.bilibili.com/all?keyword=%E5%88%98%E5%8A%9B%E6%89%AC%E6%88%90%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E6%9C%80%E4%BD%B3%E5%98%B4%E6%9B%BF",
-      "hot_value": 286530
-    },
-    {
-      "title": "冠军选手教你纵横巅峰赛如何装配",
-      "link": "https://search.bilibili.com/all?keyword=%E5%86%A0%E5%86%9B%E9%80%89%E6%89%8B%E6%95%99%E4%BD%A0%E7%BA%B5%E6%A8%AA%E5%B7%85%E5%B3%B0%E8%B5%9B%E5%A6%82%E4%BD%95%E8%A3%85%E9%85%8D",
-      "hot_value": 286598
-    },
-    {
-      "title": "刘晓艳25分钟速通四六级",
-      "link": "https://search.bilibili.com/all?keyword=%E5%88%98%E6%99%93%E8%89%B325%E5%88%86%E9%92%9F%E9%80%9F%E9%80%9A%E5%9B%9B%E5%85%AD%E7%BA%A7",
-      "hot_value": 286558
-    },
-    {
-      "title": "穿越火线潜伏定档PV",
-      "link": "https://search.bilibili.com/all?keyword=%E7%A9%BF%E8%B6%8A%E7%81%AB%E7%BA%BF%E6%BD%9C%E4%BC%8F%E5%AE%9A%E6%A1%A3PV",
-      "hot_value": 286526
-    },
-    {
-      "title": "星穹铁道TGA参展视频",
-      "link": "https://search.bilibili.com/all?keyword=%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93TGA%E5%8F%82%E5%B1%95%E8%A7%86%E9%A2%91",
-      "hot_value": 286574
-    },
-    {
-      "title": "TGA年度评选与新游汇总",
-      "link": "https://search.bilibili.com/all?keyword=TGA%E5%B9%B4%E5%BA%A6%E8%AF%84%E9%80%89%E4%B8%8E%E6%96%B0%E6%B8%B8%E6%B1%87%E6%80%BB",
-      "hot_value": 286595
-    },
-    {
-      "title": "NBA巨星亚历山大来B站了",
-      "link": "https://search.bilibili.com/all?keyword=NBA%E5%B7%A8%E6%98%9F%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7%E6%9D%A5B%E7%AB%99%E4%BA%86",
-      "hot_value": 286535
-    },
-    {
-      "title": "VCT",
-      "link": "https://search.bilibili.com/all?keyword=VCT",
-      "hot_value": 286554
-    },
-    {
-      "title": "鸣潮TGA宣传PV",
-      "link": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AETGA%E5%AE%A3%E4%BC%A0PV",
-      "hot_value": 286575
-    },
-    {
-      "title": "复联5观影前必补剧情",
-      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E8%A7%82%E5%BD%B1%E5%89%8D%E5%BF%85%E8%A1%A5%E5%89%A7%E6%83%85",
-      "hot_value": 286436
-    },
-    {
-      "title": "逆转裁判新作预告",
-      "link": "https://search.bilibili.com/all?keyword=%E9%80%86%E8%BD%AC%E8%A3%81%E5%88%A4%E6%96%B0%E4%BD%9C%E9%A2%84%E5%91%8A",
-      "hot_value": 286509
-    },
-    {
-      "title": "徐静雨谈CF潜伏新PV",
-      "link": "https://search.bilibili.com/all?keyword=%E5%BE%90%E9%9D%99%E9%9B%A8%E8%B0%88CF%E6%BD%9C%E4%BC%8F%E6%96%B0PV",
-      "hot_value": 286542
+      "title": "星铁无名底片PV",
+      "link": "https://search.bilibili.com/all?keyword=%E6%98%9F%E9%93%81%E6%97%A0%E5%90%8D%E5%BA%95%E7%89%87PV",
+      "hot_value": 286619
     },
     {
       "title": "白银之城TGA宣传PV",
@@ -150,9 +70,89 @@
       "hot_value": 286562
     },
     {
-      "title": "找不到外星人与超级AI有关吗",
-      "link": "https://search.bilibili.com/all?keyword=%E6%89%BE%E4%B8%8D%E5%88%B0%E5%A4%96%E6%98%9F%E4%BA%BA%E4%B8%8E%E8%B6%85%E7%BA%A7AI%E6%9C%89%E5%85%B3%E5%90%97",
-      "hot_value": 286488
+      "title": "厉娜许飞餐桌对谈深度复盘",
+      "link": "https://search.bilibili.com/all?keyword=%E5%8E%89%E5%A8%9C%E8%AE%B8%E9%A3%9E%E9%A4%90%E6%A1%8C%E5%AF%B9%E8%B0%88%E6%B7%B1%E5%BA%A6%E5%A4%8D%E7%9B%98",
+      "hot_value": 286648
+    },
+    {
+      "title": "陈楚生唱新写旧歌听哭了",
+      "link": "https://search.bilibili.com/all?keyword=%E9%99%88%E6%A5%9A%E7%94%9F%E5%94%B1%E6%96%B0%E5%86%99%E6%97%A7%E6%AD%8C%E5%90%AC%E5%93%AD%E4%BA%86",
+      "hot_value": 286682
+    },
+    {
+      "title": "奶糖大冒险第四期更新",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A5%B6%E7%B3%96%E5%A4%A7%E5%86%92%E9%99%A9%E7%AC%AC%E5%9B%9B%E6%9C%9F%E6%9B%B4%E6%96%B0",
+      "hot_value": 286547
+    },
+    {
+      "title": "喋血复仇2首曝PV",
+      "link": "https://search.bilibili.com/all?keyword=%E5%96%8B%E8%A1%80%E5%A4%8D%E4%BB%872%E9%A6%96%E6%9B%9DPV",
+      "hot_value": 286527
+    },
+    {
+      "title": "德爷51岁荒野求生状态",
+      "link": "https://search.bilibili.com/all?keyword=%E5%BE%B7%E7%88%B751%E5%B2%81%E8%8D%92%E9%87%8E%E6%B1%82%E7%94%9F%E7%8A%B6%E6%80%81",
+      "hot_value": 286671
+    },
+    {
+      "title": "保罗乔治战斧劈扣",
+      "link": "https://search.bilibili.com/all?keyword=%E4%BF%9D%E7%BD%97%E4%B9%94%E6%B2%BB%E6%88%98%E6%96%A7%E5%8A%88%E6%89%A3",
+      "hot_value": 286679
+    },
+    {
+      "title": "利维坦深度解析球3片段",
+      "link": "https://search.bilibili.com/all?keyword=%E5%88%A9%E7%BB%B4%E5%9D%A6%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90%E7%90%833%E7%89%87%E6%AE%B5",
+      "hot_value": 286593
+    },
+    {
+      "title": "第一视角看珠海航展",
+      "link": "https://search.bilibili.com/all?keyword=%E7%AC%AC%E4%B8%80%E8%A7%86%E8%A7%92%E7%9C%8B%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95",
+      "hot_value": 286657
+    },
+    {
+      "title": "刘晓艳25分钟速通四六级",
+      "link": "https://search.bilibili.com/all?keyword=%E5%88%98%E6%99%93%E8%89%B325%E5%88%86%E9%92%9F%E9%80%9F%E9%80%9A%E5%9B%9B%E5%85%AD%E7%BA%A7",
+      "hot_value": 286558
+    },
+    {
+      "title": "把年轻人的大集搬进村给老人",
+      "link": "https://search.bilibili.com/all?keyword=%E6%8A%8A%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E5%A4%A7%E9%9B%86%E6%90%AC%E8%BF%9B%E6%9D%91%E7%BB%99%E8%80%81%E4%BA%BA",
+      "hot_value": 286404
+    },
+    {
+      "title": "IG世界赛纪录片",
+      "link": "https://search.bilibili.com/all?keyword=IG%E4%B8%96%E7%95%8C%E8%B5%9B%E7%BA%AA%E5%BD%95%E7%89%87",
+      "hot_value": 286650
+    },
+    {
+      "title": "莫桑比克有资源为何还富不了",
+      "link": "https://search.bilibili.com/all?keyword=%E8%8E%AB%E6%A1%91%E6%AF%94%E5%85%8B%E6%9C%89%E8%B5%84%E6%BA%90%E4%B8%BA%E4%BD%95%E8%BF%98%E5%AF%8C%E4%B8%8D%E4%BA%86",
+      "hot_value": 286654
+    },
+    {
+      "title": "四六级许愿单曲425",
+      "link": "https://search.bilibili.com/all?keyword=%E5%9B%9B%E5%85%AD%E7%BA%A7%E8%AE%B8%E6%84%BF%E5%8D%95%E6%9B%B2425",
+      "hot_value": 286663
+    },
+    {
+      "title": "流放之路2正式版开荒",
+      "link": "https://search.bilibili.com/all?keyword=%E6%B5%81%E6%94%BE%E4%B9%8B%E8%B7%AF2%E6%AD%A3%E5%BC%8F%E7%89%88%E5%BC%80%E8%8D%92",
+      "hot_value": 286629
+    },
+    {
+      "title": "年终手机续航大盘点",
+      "link": "https://search.bilibili.com/all?keyword=%E5%B9%B4%E7%BB%88%E6%89%8B%E6%9C%BA%E7%BB%AD%E8%88%AA%E5%A4%A7%E7%9B%98%E7%82%B9",
+      "hot_value": 286661
+    },
+    {
+      "title": "Mrbeast回应公益质疑",
+      "link": "https://search.bilibili.com/all?keyword=Mrbeast%E5%9B%9E%E5%BA%94%E5%85%AC%E7%9B%8A%E8%B4%A8%E7%96%91",
+      "hot_value": 286508
+    },
+    {
+      "title": "复联5观影前必补剧情",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E8%A7%82%E5%BD%B1%E5%89%8D%E5%BF%85%E8%A1%A5%E5%89%A7%E6%83%85",
+      "hot_value": 286436
     }
   ]
 }
