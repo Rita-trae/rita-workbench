@@ -2,11 +2,21 @@
   "platform": "thepaper",
   "name": "澎湃",
   "emoji": "📰",
-  "updated_at": "2026-12-14T08:12:52+08:00",
+  "updated_at": "2026-12-14T22:29:32+08:00",
   "data": [
     {
       "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
       "link": "https://www.thepaper.cn/newsDetail_forward_34692341",
+      "hot_value": 0
+    },
+    {
+      "title": "视频丨习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34692573",
+      "hot_value": 0
+    },
+    {
+      "title": "习近平对甘肃白银市会宁县5.8级地震作出重要指示",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34693489",
       "hot_value": 0
     },
     {
@@ -15,93 +25,83 @@
       "hot_value": 0
     },
     {
-      "title": "马上评｜伪造警方公章、冒充央企骗警力，谁在“狂徒末路”？",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34691131",
+      "title": "甘肃白银市会宁县发生5.8级地震，中国地震局启动四级应急响应",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34692702",
       "hot_value": 0
     },
     {
-      "title": "中国奥委会原秘书长魏纪中逝世",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34691356",
+      "title": "明年起，我国调整部分消费税征收环节、税目、税率",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34695778",
       "hot_value": 0
     },
     {
-      "title": "白岩松谈受贿22亿杨有林被执行死刑：明刑正法，绝不姑息",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34689101",
+      "title": "大学应有的模样｜大学，该容许学生读一本 “无用” 的书",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34554006",
       "hot_value": 0
     },
     {
-      "title": "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34689109",
+      "title": "十大券商看后市｜继续看好A股修复行情，短期或以窄幅震荡为主",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34693047",
       "hot_value": 0
     },
     {
-      "title": "陕西汉中：一初中生体测后离世，多部门介入处理",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34690716",
+      "title": "马上评｜“手搓”不是抗拒 AI，是拥抱人的温度",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34695044",
       "hot_value": 0
     },
     {
-      "title": "人民日报深聚焦：不唯论文，学位评价的“指挥棒”之变",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34688274",
+      "title": "人民锐评：“师生互扇耳光”辞退教师，舆论为何不买账",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34691906",
       "hot_value": 0
     },
     {
-      "title": "顺风车司机猥亵女乘客被行拘6日，平台已永久封禁其实名关联账号",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34677175",
+      "title": "马上评｜充电宝新规拟出台，过渡衔接当更周全",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34693332",
       "hot_value": 0
     },
     {
-      "title": "大方之谈丨对话俞勇：教育是一场“还原”",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34659803",
+      "title": "以色列新任外长：加沙苦难是“人道悲剧”",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34692627",
       "hot_value": 0
     },
     {
-      "title": "多部门会商：本轮雨雪冰冻天气影响范围广、持续时间长，具有一定极端性",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34691382",
+      "title": "微软云服务全球多地故障超八小时，疑与软件变更有关",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34693339",
       "hot_value": 0
     },
     {
-      "title": "上海跨年迎新消费季启动，消费券、国补、区补叠加商场大促",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34691470",
+      "title": "我的科学观｜刘大椿：为什么今天我们要专门讨论科技伦理？",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34607622",
       "hot_value": 0
     },
     {
-      "title": "第十六届中国航展落幕，签订总值约2980亿元合作协议",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34691565",
+      "title": "阿加莎公版倒计时，20余种新译本将出，“封面大战”背后的翻译质量更值得关注",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34691727",
       "hot_value": 0
     },
     {
-      "title": "孙颖莎战胜王艺迪总决赛夺冠，国乒连续6年包揽女单冠亚军",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34691212",
+      "title": "直播丨甘肃会宁5.8级地震新闻发布会",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34696814",
       "hot_value": 0
     },
     {
-      "title": "中国航展｜教-15首次亮相，为何说把教练机带上航母很重要？",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34689201",
+      "title": "海南自贸港封关满一年，变化看得见、摸得着、感受得到",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34623183",
       "hot_value": 0
     },
     {
-      "title": "150亿元！超一半将投向三大先导产业：临港集团亮出产业投资“路线图”",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34688541",
+      "title": "记者手记｜封关让海南切换了“身份”，真正的影响细水长流",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34494044",
       "hot_value": 0
     },
     {
-      "title": "百亿煤企冀中能源及第二大股东同日被立案，涉未按规定披露关联交易",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34691734",
+      "title": "甘肃会宁5.8级地震已致61人遇难、百余人受伤",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34694621",
       "hot_value": 0
     },
     {
-      "title": "G20@迈阿密｜“人多”却未必“势众”，欧洲的关切会被边缘化吗",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34685443",
-      "hot_value": 0
-    },
-    {
-      "title": "视频丨中国海警达濠舰编队在黄岩岛海域举行海上公祭活动",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34691022",
-      "hot_value": 0
-    },
-    {
-      "title": "视频丨8分55秒！南京大屠杀前后新动态影像被发现",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34688491",
+      "title": "埃森科特拟下周首次访美：美以寻求修复关系，正权衡对伊朗下一步动作",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34694110",
       "hot_value": 0
     }
   ]
