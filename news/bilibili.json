@@ -2,7 +2,7 @@
   "platform": "bilibili",
   "name": "B站",
   "emoji": "📺",
-  "updated_at": "2026-12-17T00:15:40+08:00",
+  "updated_at": "2026-12-17T07:12:56+08:00",
   "data": [
     {
       "title": "剧版哈利波特预告万字解析",
@@ -10,9 +10,9 @@
       "hot_value": 287341
     },
     {
-      "title": "UP主用AI重编同济高数教材",
-      "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E7%94%A8AI%E9%87%8D%E7%BC%96%E5%90%8C%E6%B5%8E%E9%AB%98%E6%95%B0%E6%95%99%E6%9D%90",
-      "hot_value": 287343
+      "title": "特朗普突然结束发言说我要走了",
+      "link": "https://search.bilibili.com/all?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E7%AA%81%E7%84%B6%E7%BB%93%E6%9D%9F%E5%8F%91%E8%A8%80%E8%AF%B4%E6%88%91%E8%A6%81%E8%B5%B0%E4%BA%86",
+      "hot_value": 287282
     },
     {
       "title": "服务器内存暴跌约40%",
@@ -30,9 +30,9 @@
       "hot_value": 287286
     },
     {
-      "title": "特朗普突然结束发言说我要走了",
-      "link": "https://search.bilibili.com/all?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E7%AA%81%E7%84%B6%E7%BB%93%E6%9D%9F%E5%8F%91%E8%A8%80%E8%AF%B4%E6%88%91%E8%A6%81%E8%B5%B0%E4%BA%86",
-      "hot_value": 287282
+      "title": "奶龙把奶蛙告了",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A5%B6%E9%BE%99%E6%8A%8A%E5%A5%B6%E8%9B%99%E5%91%8A%E4%BA%86",
+      "hot_value": 287324
     },
     {
       "title": "新海诚新作将公布",
@@ -40,19 +40,19 @@
       "hot_value": 287284
     },
     {
+      "title": "莫兰特为何与约基奇起冲突",
+      "link": "https://search.bilibili.com/all?keyword=%E8%8E%AB%E5%85%B0%E7%89%B9%E4%B8%BA%E4%BD%95%E4%B8%8E%E7%BA%A6%E5%9F%BA%E5%A5%87%E8%B5%B7%E5%86%B2%E7%AA%81",
+      "hot_value": 287305
+    },
+    {
+      "title": "UP主用AI重编同济高数教材",
+      "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E7%94%A8AI%E9%87%8D%E7%BC%96%E5%90%8C%E6%B5%8E%E9%AB%98%E6%95%B0%E6%95%99%E6%9D%90",
+      "hot_value": 287343
+    },
+    {
       "title": "Chovy获LCK年度最佳选手奖",
       "link": "https://search.bilibili.com/all?keyword=Chovy%E8%8E%B7LCK%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E9%80%89%E6%89%8B%E5%A5%96",
       "hot_value": 287340
-    },
-    {
-      "title": "奶龙把奶蛙告了",
-      "link": "https://search.bilibili.com/all?keyword=%E5%A5%B6%E9%BE%99%E6%8A%8A%E5%A5%B6%E8%9B%99%E5%91%8A%E4%BA%86",
-      "hot_value": 287324
-    },
-    {
-      "title": "复联5口碑为什么两极分化",
-      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%A4%E6%9E%81%E5%88%86%E5%8C%96",
-      "hot_value": 287280
     },
     {
       "title": "复联5真的那么烂吗",
@@ -60,19 +60,19 @@
       "hot_value": 287299
     },
     {
-      "title": "DeepSeek 1214对比测评",
-      "link": "https://search.bilibili.com/all?keyword=DeepSeek%201214%E5%AF%B9%E6%AF%94%E6%B5%8B%E8%AF%84",
-      "hot_value": 287287
+      "title": "复联5口碑为什么两极分化",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%A4%E6%9E%81%E5%88%86%E5%8C%96",
+      "hot_value": 287280
     },
     {
-      "title": "林书豪来B站了",
-      "link": "https://search.bilibili.com/all?keyword=%E6%9E%97%E4%B9%A6%E8%B1%AA%E6%9D%A5B%E7%AB%99%E4%BA%86",
-      "hot_value": 287272
+      "title": "泽连斯基称若能停战愿下台",
+      "link": "https://search.bilibili.com/all?keyword=%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E7%A7%B0%E8%8B%A5%E8%83%BD%E5%81%9C%E6%88%98%E6%84%BF%E4%B8%8B%E5%8F%B0",
+      "hot_value": 287331
     },
     {
-      "title": "莫兰特为何与约基奇起冲突",
-      "link": "https://search.bilibili.com/all?keyword=%E8%8E%AB%E5%85%B0%E7%89%B9%E4%B8%BA%E4%BD%95%E4%B8%8E%E7%BA%A6%E5%9F%BA%E5%A5%87%E8%B5%B7%E5%86%B2%E7%AA%81",
-      "hot_value": 287305
+      "title": "UP主带你沉浸式感受湖北大雪",
+      "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E5%B8%A6%E4%BD%A0%E6%B2%89%E6%B5%B8%E5%BC%8F%E6%84%9F%E5%8F%97%E6%B9%96%E5%8C%97%E5%A4%A7%E9%9B%AA",
+      "hot_value": 287268
     },
     {
       "title": "复联5首映第一波评价来了",
@@ -85,54 +85,9 @@
       "hot_value": 287325
     },
     {
-      "title": "假如沈腾在霍格沃茨开龙餐馆",
-      "link": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E6%B2%88%E8%85%BE%E5%9C%A8%E9%9C%8D%E6%A0%BC%E6%B2%83%E8%8C%A8%E5%BC%80%E9%BE%99%E9%A4%90%E9%A6%86",
-      "hot_value": 287216
-    },
-    {
-      "title": "UP主带你沉浸式感受湖北大雪",
-      "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E5%B8%A6%E4%BD%A0%E6%B2%89%E6%B5%B8%E5%BC%8F%E6%84%9F%E5%8F%97%E6%B9%96%E5%8C%97%E5%A4%A7%E9%9B%AA",
-      "hot_value": 287268
-    },
-    {
-      "title": "异环妮夏角色PV",
-      "link": "https://search.bilibili.com/all?keyword=%E5%BC%82%E7%8E%AF%E5%A6%AE%E5%A4%8F%E8%A7%92%E8%89%B2PV",
-      "hot_value": 287235
-    },
-    {
-      "title": "BLG庆功宴全员大合影",
-      "link": "https://search.bilibili.com/all?keyword=BLG%E5%BA%86%E5%8A%9F%E5%AE%B4%E5%85%A8%E5%91%98%E5%A4%A7%E5%90%88%E5%BD%B1",
-      "hot_value": 287322
-    },
-    {
-      "title": "复联5无剧透点评",
-      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E6%97%A0%E5%89%A7%E9%80%8F%E7%82%B9%E8%AF%84",
-      "hot_value": 287263
-    },
-    {
-      "title": "何同学DIY雷神之锤",
-      "link": "https://search.bilibili.com/all?keyword=%E4%BD%95%E5%90%8C%E5%AD%A6DIY%E9%9B%B7%E7%A5%9E%E4%B9%8B%E9%94%A4",
-      "hot_value": 287266
-    },
-    {
-      "title": "GPT能打过LOL职业选手吗",
-      "link": "https://search.bilibili.com/all?keyword=GPT%E8%83%BD%E6%89%93%E8%BF%87LOL%E8%81%8C%E4%B8%9A%E9%80%89%E6%89%8B%E5%90%97",
-      "hot_value": 287314
-    },
-    {
-      "title": "纯路人如何看懂复联5",
-      "link": "https://search.bilibili.com/all?keyword=%E7%BA%AF%E8%B7%AF%E4%BA%BA%E5%A6%82%E4%BD%95%E7%9C%8B%E6%87%82%E5%A4%8D%E8%81%945",
-      "hot_value": 287218
-    },
-    {
-      "title": "原神安娜丝塔夏全方位测评",
-      "link": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%AE%89%E5%A8%9C%E4%B8%9D%E5%A1%94%E5%A4%8F%E5%85%A8%E6%96%B9%E4%BD%8D%E6%B5%8B%E8%AF%84",
-      "hot_value": 287211
-    },
-    {
-      "title": "莱文特的数学成果能超过OpenAI吗",
-      "link": "https://search.bilibili.com/all?keyword=%E8%8E%B1%E6%96%87%E7%89%B9%E7%9A%84%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E8%83%BD%E8%B6%85%E8%BF%87OpenAI%E5%90%97",
-      "hot_value": 287213
+      "title": "湖北安徽将迎第二波暴雪",
+      "link": "https://search.bilibili.com/all?keyword=%E6%B9%96%E5%8C%97%E5%AE%89%E5%BE%BD%E5%B0%86%E8%BF%8E%E7%AC%AC%E4%BA%8C%E6%B3%A2%E6%9A%B4%E9%9B%AA",
+      "hot_value": 287262
     },
     {
       "title": "村里的航展",
@@ -140,14 +95,59 @@
       "hot_value": 287248
     },
     {
-      "title": "张家齐把鲁豫聊哭了",
-      "link": "https://search.bilibili.com/all?keyword=%E5%BC%A0%E5%AE%B6%E9%BD%90%E6%8A%8A%E9%B2%81%E8%B1%AB%E8%81%8A%E5%93%AD%E4%BA%86",
-      "hot_value": 287249
+      "title": "师生互扇风波背后的处理困境在哪",
+      "link": "https://search.bilibili.com/all?keyword=%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E9%A3%8E%E6%B3%A2%E8%83%8C%E5%90%8E%E7%9A%84%E5%A4%84%E7%90%86%E5%9B%B0%E5%A2%83%E5%9C%A8%E5%93%AA",
+      "hot_value": 287230
     },
     {
-      "title": "老外挑战深圳坐卡车去喀什",
-      "link": "https://search.bilibili.com/all?keyword=%E8%80%81%E5%A4%96%E6%8C%91%E6%88%98%E6%B7%B1%E5%9C%B3%E5%9D%90%E5%8D%A1%E8%BD%A6%E5%8E%BB%E5%96%80%E4%BB%80",
-      "hot_value": 287237
+      "title": "如果上学是一款游戏",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A6%82%E6%9E%9C%E4%B8%8A%E5%AD%A6%E6%98%AF%E4%B8%80%E6%AC%BE%E6%B8%B8%E6%88%8F",
+      "hot_value": 287311
+    },
+    {
+      "title": "复联5无剧透点评",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E6%97%A0%E5%89%A7%E9%80%8F%E7%82%B9%E8%AF%84",
+      "hot_value": 287263
+    },
+    {
+      "title": "意大利靠吃能解决梭子蟹入侵吗",
+      "link": "https://search.bilibili.com/all?keyword=%E6%84%8F%E5%A4%A7%E5%88%A9%E9%9D%A0%E5%90%83%E8%83%BD%E8%A7%A3%E5%86%B3%E6%A2%AD%E5%AD%90%E8%9F%B9%E5%85%A5%E4%BE%B5%E5%90%97",
+      "hot_value": 287329
+    },
+    {
+      "title": "把威龙的一生做成游戏",
+      "link": "https://search.bilibili.com/all?keyword=%E6%8A%8A%E5%A8%81%E9%BE%99%E7%9A%84%E4%B8%80%E7%94%9F%E5%81%9A%E6%88%90%E6%B8%B8%E6%88%8F",
+      "hot_value": 287342
+    },
+    {
+      "title": "莱文特的数学成果能超过OpenAI吗",
+      "link": "https://search.bilibili.com/all?keyword=%E8%8E%B1%E6%96%87%E7%89%B9%E7%9A%84%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E8%83%BD%E8%B6%85%E8%BF%87OpenAI%E5%90%97",
+      "hot_value": 287213
+    },
+    {
+      "title": "原神安娜丝塔夏全方位测评",
+      "link": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%AE%89%E5%A8%9C%E4%B8%9D%E5%A1%94%E5%A4%8F%E5%85%A8%E6%96%B9%E4%BD%8D%E6%B5%8B%E8%AF%84",
+      "hot_value": 287211
+    },
+    {
+      "title": "2026出海企业谁最能打",
+      "link": "https://search.bilibili.com/all?keyword=2026%E5%87%BA%E6%B5%B7%E4%BC%81%E4%B8%9A%E8%B0%81%E6%9C%80%E8%83%BD%E6%89%93",
+      "hot_value": 287259
+    },
+    {
+      "title": "BLG庆功宴全员大合影",
+      "link": "https://search.bilibili.com/all?keyword=BLG%E5%BA%86%E5%8A%9F%E5%AE%B4%E5%85%A8%E5%91%98%E5%A4%A7%E5%90%88%E5%BD%B1",
+      "hot_value": 287322
+    },
+    {
+      "title": "珠海航展向世界传递什么信号",
+      "link": "https://search.bilibili.com/all?keyword=%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E5%90%91%E4%B8%96%E7%95%8C%E4%BC%A0%E9%80%92%E4%BB%80%E4%B9%88%E4%BF%A1%E5%8F%B7",
+      "hot_value": 287207
+    },
+    {
+      "title": "复联5能让漫威重回巅峰吗",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E8%83%BD%E8%AE%A9%E6%BC%AB%E5%A8%81%E9%87%8D%E5%9B%9E%E5%B7%85%E5%B3%B0%E5%90%97",
+      "hot_value": 287275
     },
     {
       "title": "复联5有观影门槛吗",
