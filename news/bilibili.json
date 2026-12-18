@@ -2,7 +2,7 @@
   "platform": "bilibili",
   "name": "B站",
   "emoji": "📺",
-  "updated_at": "2026-12-18T05:03:23+08:00",
+  "updated_at": "2026-12-18T08:40:14+08:00",
   "data": [
     {
       "title": "羊年春晚吉祥物发布",
@@ -10,9 +10,14 @@
       "hot_value": 287471
     },
     {
-      "title": "日食记回应未使用AI",
-      "link": "https://search.bilibili.com/all?keyword=%E6%97%A5%E9%A3%9F%E8%AE%B0%E5%9B%9E%E5%BA%94%E6%9C%AA%E4%BD%BF%E7%94%A8AI",
-      "hot_value": 287440
+      "title": "CS2年底大赛抽象合集",
+      "link": "https://search.bilibili.com/all?keyword=CS2%E5%B9%B4%E5%BA%95%E5%A4%A7%E8%B5%9B%E6%8A%BD%E8%B1%A1%E5%90%88%E9%9B%86",
+      "hot_value": 287450
+    },
+    {
+      "title": "鲁比奥会竞选美国总统吗",
+      "link": "https://search.bilibili.com/all?keyword=%E9%B2%81%E6%AF%94%E5%A5%A5%E4%BC%9A%E7%AB%9E%E9%80%89%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E5%90%97",
+      "hot_value": 287465
     },
     {
       "title": "RTX3070TI重新生产后有何变化",
@@ -25,14 +30,24 @@
       "hot_value": 287493
     },
     {
-      "title": "复联5全剧透影评",
-      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E5%85%A8%E5%89%A7%E9%80%8F%E5%BD%B1%E8%AF%84",
-      "hot_value": 287484
-    },
-    {
       "title": "荣梓杉被刑拘",
       "link": "https://search.bilibili.com/all?keyword=%E8%8D%A3%E6%A2%93%E6%9D%89%E8%A2%AB%E5%88%91%E6%8B%98",
       "hot_value": 287473
+    },
+    {
+      "title": "沈腾 我是钢铁侠我摊牌啦",
+      "link": "https://search.bilibili.com/all?keyword=%E6%B2%88%E8%85%BE%20%E6%88%91%E6%98%AF%E9%92%A2%E9%93%81%E4%BE%A0%E6%88%91%E6%91%8A%E7%89%8C%E5%95%A6",
+      "hot_value": 287525
+    },
+    {
+      "title": "考研政治蒙题技巧",
+      "link": "https://search.bilibili.com/all?keyword=%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB%E8%92%99%E9%A2%98%E6%8A%80%E5%B7%A7",
+      "hot_value": 287434
+    },
+    {
+      "title": "全剧透点评复联5到底烂在哪",
+      "link": "https://search.bilibili.com/all?keyword=%E5%85%A8%E5%89%A7%E9%80%8F%E7%82%B9%E8%AF%84%E5%A4%8D%E8%81%945%E5%88%B0%E5%BA%95%E7%83%82%E5%9C%A8%E5%93%AA",
+      "hot_value": 287488
     },
     {
       "title": "毁灭博士 为什么你要骗我",
@@ -40,59 +55,9 @@
       "hot_value": 287401
     },
     {
-      "title": "JDG官宣Tarzan加入",
-      "link": "https://search.bilibili.com/all?keyword=JDG%E5%AE%98%E5%AE%A3Tarzan%E5%8A%A0%E5%85%A5",
-      "hot_value": 287466
-    },
-    {
-      "title": "掘金快船重磅交易谁获利了",
-      "link": "https://search.bilibili.com/all?keyword=%E6%8E%98%E9%87%91%E5%BF%AB%E8%88%B9%E9%87%8D%E7%A3%85%E4%BA%A4%E6%98%93%E8%B0%81%E8%8E%B7%E5%88%A9%E4%BA%86",
-      "hot_value": 287516
-    },
-    {
-      "title": "大巴黎球星K77入驻B站",
-      "link": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E5%B7%B4%E9%BB%8E%E7%90%83%E6%98%9FK77%E5%85%A5%E9%A9%BBB%E7%AB%99",
-      "hot_value": 287456
-    },
-    {
       "title": "异人之下游戏原谅雀巢了",
       "link": "https://search.bilibili.com/all?keyword=%E5%BC%82%E4%BA%BA%E4%B9%8B%E4%B8%8B%E6%B8%B8%E6%88%8F%E5%8E%9F%E8%B0%85%E9%9B%80%E5%B7%A2%E4%BA%86",
       "hot_value": 287503
-    },
-    {
-      "title": "TES官宣Creme离队",
-      "link": "https://search.bilibili.com/all?keyword=TES%E5%AE%98%E5%AE%A3Creme%E7%A6%BB%E9%98%9F",
-      "hot_value": 287398
-    },
-    {
-      "title": "新海诚新作明年日本上映",
-      "link": "https://search.bilibili.com/all?keyword=%E6%96%B0%E6%B5%B7%E8%AF%9A%E6%96%B0%E4%BD%9C%E6%98%8E%E5%B9%B4%E6%97%A5%E6%9C%AC%E4%B8%8A%E6%98%A0",
-      "hot_value": 287457
-    },
-    {
-      "title": "复联5真实影评",
-      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E7%9C%9F%E5%AE%9E%E5%BD%B1%E8%AF%84",
-      "hot_value": 287418
-    },
-    {
-      "title": "复联5真的那么烂吗",
-      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E7%9C%9F%E7%9A%84%E9%82%A3%E4%B9%88%E7%83%82%E5%90%97",
-      "hot_value": 287299
-    },
-    {
-      "title": "鲁比奥会竞选美国总统吗",
-      "link": "https://search.bilibili.com/all?keyword=%E9%B2%81%E6%AF%94%E5%A5%A5%E4%BC%9A%E7%AB%9E%E9%80%89%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E5%90%97",
-      "hot_value": 287465
-    },
-    {
-      "title": "师生互扇风波背后的处理困境在哪",
-      "link": "https://search.bilibili.com/all?keyword=%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E9%A3%8E%E6%B3%A2%E8%83%8C%E5%90%8E%E7%9A%84%E5%A4%84%E7%90%86%E5%9B%B0%E5%A2%83%E5%9C%A8%E5%93%AA",
-      "hot_value": 287230
-    },
-    {
-      "title": "异于天堂游戏主题曲",
-      "link": "https://search.bilibili.com/all?keyword=%E5%BC%82%E4%BA%8E%E5%A4%A9%E5%A0%82%E6%B8%B8%E6%88%8F%E4%B8%BB%E9%A2%98%E6%9B%B2",
-      "hot_value": 287497
     },
     {
       "title": "于谦首次挑战抽象配音",
@@ -100,29 +65,39 @@
       "hot_value": 287474
     },
     {
-      "title": "第一序列第二季开播",
-      "link": "https://search.bilibili.com/all?keyword=%E7%AC%AC%E4%B8%80%E5%BA%8F%E5%88%97%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%BC%80%E6%92%AD",
-      "hot_value": 287383
+      "title": "震后跨越2000多公里的新疆抓饭",
+      "link": "https://search.bilibili.com/all?keyword=%E9%9C%87%E5%90%8E%E8%B7%A8%E8%B6%8A2000%E5%A4%9A%E5%85%AC%E9%87%8C%E7%9A%84%E6%96%B0%E7%96%86%E6%8A%93%E9%A5%AD",
+      "hot_value": 287393
     },
     {
-      "title": "中国团队用AI推进哥德巴赫猜想",
-      "link": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E5%9B%A2%E9%98%9F%E7%94%A8AI%E6%8E%A8%E8%BF%9B%E5%93%A5%E5%BE%B7%E5%B7%B4%E8%B5%AB%E7%8C%9C%E6%83%B3",
-      "hot_value": 287492
+      "title": "异人之下开服就成气候了",
+      "link": "https://search.bilibili.com/all?keyword=%E5%BC%82%E4%BA%BA%E4%B9%8B%E4%B8%8B%E5%BC%80%E6%9C%8D%E5%B0%B1%E6%88%90%E6%B0%94%E5%80%99%E4%BA%86",
+      "hot_value": 287458
     },
     {
-      "title": "张家齐把鲁豫聊哭了",
-      "link": "https://search.bilibili.com/all?keyword=%E5%BC%A0%E5%AE%B6%E9%BD%90%E6%8A%8A%E9%B2%81%E8%B1%AB%E8%81%8A%E5%93%AD%E4%BA%86",
-      "hot_value": 287249
+      "title": "火影冬日我爱罗全技能爆料",
+      "link": "https://search.bilibili.com/all?keyword=%E7%81%AB%E5%BD%B1%E5%86%AC%E6%97%A5%E6%88%91%E7%88%B1%E7%BD%97%E5%85%A8%E6%8A%80%E8%83%BD%E7%88%86%E6%96%99",
+      "hot_value": 287502
     },
     {
-      "title": "南方暴雪会影响农作物吗",
-      "link": "https://search.bilibili.com/all?keyword=%E5%8D%97%E6%96%B9%E6%9A%B4%E9%9B%AA%E4%BC%9A%E5%BD%B1%E5%93%8D%E5%86%9C%E4%BD%9C%E7%89%A9%E5%90%97",
-      "hot_value": 287511
+      "title": "掘金快船重磅交易谁获利了",
+      "link": "https://search.bilibili.com/all?keyword=%E6%8E%98%E9%87%91%E5%BF%AB%E8%88%B9%E9%87%8D%E7%A3%85%E4%BA%A4%E6%98%93%E8%B0%81%E8%8E%B7%E5%88%A9%E4%BA%86",
+      "hot_value": 287516
     },
     {
-      "title": "复联5无剧透点评",
-      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E6%97%A0%E5%89%A7%E9%80%8F%E7%82%B9%E8%AF%84",
-      "hot_value": 287263
+      "title": "JDG官宣Tarzan加入",
+      "link": "https://search.bilibili.com/all?keyword=JDG%E5%AE%98%E5%AE%A3Tarzan%E5%8A%A0%E5%85%A5",
+      "hot_value": 287466
+    },
+    {
+      "title": "师生互扇风波背后的处理困境在哪",
+      "link": "https://search.bilibili.com/all?keyword=%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E9%A3%8E%E6%B3%A2%E8%83%8C%E5%90%8E%E7%9A%84%E5%A4%84%E7%90%86%E5%9B%B0%E5%A2%83%E5%9C%A8%E5%93%AA",
+      "hot_value": 287230
+    },
+    {
+      "title": "UP主回应白虎宫百万争议",
+      "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E5%9B%9E%E5%BA%94%E7%99%BD%E8%99%8E%E5%AE%AB%E7%99%BE%E4%B8%87%E4%BA%89%E8%AE%AE",
+      "hot_value": 287443
     },
     {
       "title": "复联5口碑为何崩盘",
@@ -130,29 +105,54 @@
       "hot_value": 287423
     },
     {
-      "title": "洛克王国S6赛季PV",
-      "link": "https://search.bilibili.com/all?keyword=%E6%B4%9B%E5%85%8B%E7%8E%8B%E5%9B%BDS6%E8%B5%9B%E5%AD%A3PV",
-      "hot_value": 287380
+      "title": "第一序列第二季开播",
+      "link": "https://search.bilibili.com/all?keyword=%E7%AC%AC%E4%B8%80%E5%BA%8F%E5%88%97%E7%AC%AC%E4%BA%8C%E5%AD%A3%E5%BC%80%E6%92%AD",
+      "hot_value": 287383
     },
     {
-      "title": "震后跨越2000多公里的新疆抓饭",
-      "link": "https://search.bilibili.com/all?keyword=%E9%9C%87%E5%90%8E%E8%B7%A8%E8%B6%8A2000%E5%A4%9A%E5%85%AC%E9%87%8C%E7%9A%84%E6%96%B0%E7%96%86%E6%8A%93%E9%A5%AD",
-      "hot_value": 287393
+      "title": "央视曝光求职碰瓷套路",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E6%B1%82%E8%81%8C%E7%A2%B0%E7%93%B7%E5%A5%97%E8%B7%AF",
+      "hot_value": 287489
     },
     {
-      "title": "后会友期赛级忍人VS赛级狼人",
-      "link": "https://search.bilibili.com/all?keyword=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%B5%9B%E7%BA%A7%E5%BF%8D%E4%BA%BAVS%E8%B5%9B%E7%BA%A7%E7%8B%BC%E4%BA%BA",
-      "hot_value": 287391
+      "title": "复联5真的那么烂吗",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E7%9C%9F%E7%9A%84%E9%82%A3%E4%B9%88%E7%83%82%E5%90%97",
+      "hot_value": 287299
     },
     {
-      "title": "新海诚新作动画公布",
-      "link": "https://search.bilibili.com/all?keyword=%E6%96%B0%E6%B5%B7%E8%AF%9A%E6%96%B0%E4%BD%9C%E5%8A%A8%E7%94%BB%E5%85%AC%E5%B8%83",
-      "hot_value": 287487
+      "title": "逆天复联5",
+      "link": "https://search.bilibili.com/all?keyword=%E9%80%86%E5%A4%A9%E5%A4%8D%E8%81%945",
+      "hot_value": 287382
     },
     {
       "title": "从HLE视角看Knight发条的压迫感",
       "link": "https://search.bilibili.com/all?keyword=%E4%BB%8EHLE%E8%A7%86%E8%A7%92%E7%9C%8BKnight%E5%8F%91%E6%9D%A1%E7%9A%84%E5%8E%8B%E8%BF%AB%E6%84%9F",
       "hot_value": 287520
+    },
+    {
+      "title": "日食记回应未使用AI",
+      "link": "https://search.bilibili.com/all?keyword=%E6%97%A5%E9%A3%9F%E8%AE%B0%E5%9B%9E%E5%BA%94%E6%9C%AA%E4%BD%BF%E7%94%A8AI",
+      "hot_value": 287440
+    },
+    {
+      "title": "复联5全剧透影评",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E5%85%A8%E5%89%A7%E9%80%8F%E5%BD%B1%E8%AF%84",
+      "hot_value": 287484
+    },
+    {
+      "title": "复联5真实影评",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E7%9C%9F%E5%AE%9E%E5%BD%B1%E8%AF%84",
+      "hot_value": 287418
+    },
+    {
+      "title": "张家齐把鲁豫聊哭了",
+      "link": "https://search.bilibili.com/all?keyword=%E5%BC%A0%E5%AE%B6%E9%BD%90%E6%8A%8A%E9%B2%81%E8%B1%AB%E8%81%8A%E5%93%AD%E4%BA%86",
+      "hot_value": 287249
+    },
+    {
+      "title": "南方多地12月下起暴雪",
+      "link": "https://search.bilibili.com/all?keyword=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B012%E6%9C%88%E4%B8%8B%E8%B5%B7%E6%9A%B4%E9%9B%AA",
+      "hot_value": 287334
     }
   ]
 }
