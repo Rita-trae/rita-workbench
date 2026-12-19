@@ -2,7 +2,7 @@
   "platform": "bilibili",
   "name": "B站",
   "emoji": "📺",
-  "updated_at": "2026-12-19T09:08:02+08:00",
+  "updated_at": "2026-12-19T14:19:28+08:00",
   "data": [
     {
       "title": "2026你登陆B站多少天",
@@ -10,14 +10,44 @@
       "hot_value": 287726
     },
     {
-      "title": "复联5片尾彩蛋有何用意",
-      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E7%89%87%E5%B0%BE%E5%BD%A9%E8%9B%8B%E6%9C%89%E4%BD%95%E7%94%A8%E6%84%8F",
-      "hot_value": 287728
+      "title": "韩立被困血罗罩",
+      "link": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E7%AB%8B%E8%A2%AB%E5%9B%B0%E8%A1%80%E7%BD%97%E7%BD%A9",
+      "hot_value": 287744
     },
     {
-      "title": "Claude会颠覆生物学基础吗",
-      "link": "https://search.bilibili.com/all?keyword=Claude%E4%BC%9A%E9%A2%A0%E8%A6%86%E7%94%9F%E7%89%A9%E5%AD%A6%E5%9F%BA%E7%A1%80%E5%90%97",
-      "hot_value": 287729
+      "title": "央视披露尊界V800调查细节",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%AE%E8%A7%86%E6%8A%AB%E9%9C%B2%E5%B0%8A%E7%95%8CV800%E8%B0%83%E6%9F%A5%E7%BB%86%E8%8A%82",
+      "hot_value": 287743
+    },
+    {
+      "title": "雨爱但是冻雨",
+      "link": "https://search.bilibili.com/all?keyword=%E9%9B%A8%E7%88%B1%E4%BD%86%E6%98%AF%E5%86%BB%E9%9B%A8",
+      "hot_value": 287724
+    },
+    {
+      "title": "ELK回应为何加盟IG",
+      "link": "https://search.bilibili.com/all?keyword=ELK%E5%9B%9E%E5%BA%94%E4%B8%BA%E4%BD%95%E5%8A%A0%E7%9B%9FIG",
+      "hot_value": 287759
+    },
+    {
+      "title": "尊界V800踏板支架断裂原因查明",
+      "link": "https://search.bilibili.com/all?keyword=%E5%B0%8A%E7%95%8CV800%E8%B8%8F%E6%9D%BF%E6%94%AF%E6%9E%B6%E6%96%AD%E8%A3%82%E5%8E%9F%E5%9B%A0%E6%9F%A5%E6%98%8E",
+      "hot_value": 287733
+    },
+    {
+      "title": "球迷的年度挚爱UP主会是谁",
+      "link": "https://search.bilibili.com/all?keyword=%E7%90%83%E8%BF%B7%E7%9A%84%E5%B9%B4%E5%BA%A6%E6%8C%9A%E7%88%B1UP%E4%B8%BB%E4%BC%9A%E6%98%AF%E8%B0%81",
+      "hot_value": 287746
+    },
+    {
+      "title": "IG官宣ELK加入",
+      "link": "https://search.bilibili.com/all?keyword=IG%E5%AE%98%E5%AE%A3ELK%E5%8A%A0%E5%85%A5",
+      "hot_value": 287752
+    },
+    {
+      "title": "燕云十六声姑苏版本PV",
+      "link": "https://search.bilibili.com/all?keyword=%E7%87%95%E4%BA%91%E5%8D%81%E5%85%AD%E5%A3%B0%E5%A7%91%E8%8B%8F%E7%89%88%E6%9C%ACPV",
+      "hot_value": 287754
     },
     {
       "title": "解锁你的2026宝藏博物馆",
@@ -30,74 +60,9 @@
       "hot_value": 287702
     },
     {
-      "title": "复联5剧情时间线有何漏洞",
-      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E5%89%A7%E6%83%85%E6%97%B6%E9%97%B4%E7%BA%BF%E6%9C%89%E4%BD%95%E6%BC%8F%E6%B4%9E",
-      "hot_value": 287715
-    },
-    {
-      "title": "Key725的年度挚爱竟是他",
-      "link": "https://search.bilibili.com/all?keyword=Key725%E7%9A%84%E5%B9%B4%E5%BA%A6%E6%8C%9A%E7%88%B1%E7%AB%9F%E6%98%AF%E4%BB%96",
-      "hot_value": 287713
-    },
-    {
-      "title": "毁灭大专什么梗",
-      "link": "https://search.bilibili.com/all?keyword=%E6%AF%81%E7%81%AD%E5%A4%A7%E4%B8%93%E4%BB%80%E4%B9%88%E6%A2%97",
-      "hot_value": 287709
-    },
-    {
-      "title": "对对子战神2026",
-      "link": "https://search.bilibili.com/all?keyword=%E5%AF%B9%E5%AF%B9%E5%AD%90%E6%88%98%E7%A5%9E2026",
-      "hot_value": 287712
-    },
-    {
-      "title": "内存长期协议面临违约风险",
-      "link": "https://search.bilibili.com/all?keyword=%E5%86%85%E5%AD%98%E9%95%BF%E6%9C%9F%E5%8D%8F%E8%AE%AE%E9%9D%A2%E4%B8%B4%E8%BF%9D%E7%BA%A6%E9%A3%8E%E9%99%A9",
-      "hot_value": 287714
-    },
-    {
-      "title": "年底内娱闹剧来袭",
-      "link": "https://search.bilibili.com/all?keyword=%E5%B9%B4%E5%BA%95%E5%86%85%E5%A8%B1%E9%97%B9%E5%89%A7%E6%9D%A5%E8%A2%AD",
-      "hot_value": 287716
-    },
-    {
-      "title": "chilichill原神再出神曲",
-      "link": "https://search.bilibili.com/all?keyword=chilichill%E5%8E%9F%E7%A5%9E%E5%86%8D%E5%87%BA%E7%A5%9E%E6%9B%B2",
-      "hot_value": 287606
-    },
-    {
-      "title": "以色列新总理什么来历",
-      "link": "https://search.bilibili.com/all?keyword=%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86%E4%BB%80%E4%B9%88%E6%9D%A5%E5%8E%86",
-      "hot_value": 287568
-    },
-    {
-      "title": "第五人格COA10狱城狂欢",
-      "link": "https://search.bilibili.com/all?keyword=%E7%AC%AC%E4%BA%94%E4%BA%BA%E6%A0%BCCOA10%E7%8B%B1%E5%9F%8E%E7%8B%82%E6%AC%A2",
-      "hot_value": 287659
-    },
-    {
-      "title": "这组实拍图震撼到被说一眼AI",
-      "link": "https://search.bilibili.com/all?keyword=%E8%BF%99%E7%BB%84%E5%AE%9E%E6%8B%8D%E5%9B%BE%E9%9C%87%E6%92%BC%E5%88%B0%E8%A2%AB%E8%AF%B4%E4%B8%80%E7%9C%BCAI",
-      "hot_value": 287718
-    },
-    {
-      "title": "UP主回应白虎宫百万争议",
-      "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E5%9B%9E%E5%BA%94%E7%99%BD%E8%99%8E%E5%AE%AB%E7%99%BE%E4%B8%87%E4%BA%89%E8%AE%AE",
-      "hot_value": 287443
-    },
-    {
-      "title": "steam冬促史低游戏盘点",
-      "link": "https://search.bilibili.com/all?keyword=steam%E5%86%AC%E4%BF%83%E5%8F%B2%E4%BD%8E%E6%B8%B8%E6%88%8F%E7%9B%98%E7%82%B9",
-      "hot_value": 287569
-    },
-    {
-      "title": "上海会由雨转雪吗",
-      "link": "https://search.bilibili.com/all?keyword=%E4%B8%8A%E6%B5%B7%E4%BC%9A%E7%94%B1%E9%9B%A8%E8%BD%AC%E9%9B%AA%E5%90%97",
-      "hot_value": 287722
-    },
-    {
-      "title": "国际人道法模拟法庭20周年",
-      "link": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E9%99%85%E4%BA%BA%E9%81%93%E6%B3%95%E6%A8%A1%E6%8B%9F%E6%B3%95%E5%BA%AD20%E5%91%A8%E5%B9%B4",
-      "hot_value": 287677
+      "title": "复联5片尾彩蛋有何用意",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E7%89%87%E5%B0%BE%E5%BD%A9%E8%9B%8B%E6%9C%89%E4%BD%95%E7%94%A8%E6%84%8F",
+      "hot_value": 287728
     },
     {
       "title": "霍格沃兹东北校区开学典礼",
@@ -105,39 +70,14 @@
       "hot_value": 287708
     },
     {
-      "title": "特大暴雪来了",
-      "link": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%A4%A7%E6%9A%B4%E9%9B%AA%E6%9D%A5%E4%BA%86",
-      "hot_value": 287707
+      "title": "chilichill原神再出神曲",
+      "link": "https://search.bilibili.com/all?keyword=chilichill%E5%8E%9F%E7%A5%9E%E5%86%8D%E5%87%BA%E7%A5%9E%E6%9B%B2",
+      "hot_value": 287606
     },
     {
-      "title": "日食记回应未使用AI",
-      "link": "https://search.bilibili.com/all?keyword=%E6%97%A5%E9%A3%9F%E8%AE%B0%E5%9B%9E%E5%BA%94%E6%9C%AA%E4%BD%BF%E7%94%A8AI",
-      "hot_value": 287440
-    },
-    {
-      "title": "全剧透评价复联5为何翻车",
-      "link": "https://search.bilibili.com/all?keyword=%E5%85%A8%E5%89%A7%E9%80%8F%E8%AF%84%E4%BB%B7%E5%A4%8D%E8%81%945%E4%B8%BA%E4%BD%95%E7%BF%BB%E8%BD%A6",
-      "hot_value": 287537
-    },
-    {
-      "title": "熊孩子惹祸究竟是谁的错",
-      "link": "https://search.bilibili.com/all?keyword=%E7%86%8A%E5%AD%A9%E5%AD%90%E6%83%B9%E7%A5%B8%E7%A9%B6%E7%AB%9F%E6%98%AF%E8%B0%81%E7%9A%84%E9%94%99",
-      "hot_value": 287694
-    },
-    {
-      "title": "ATE IRON",
-      "link": "https://search.bilibili.com/all?keyword=ATE%20IRON",
-      "hot_value": 287681
-    },
-    {
-      "title": "国家明确大学生军训21天",
-      "link": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E5%AE%B6%E6%98%8E%E7%A1%AE%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%86%9B%E8%AE%AD21%E5%A4%A9",
-      "hot_value": 287671
-    },
-    {
-      "title": "全剧透点评复联5到底烂在哪",
-      "link": "https://search.bilibili.com/all?keyword=%E5%85%A8%E5%89%A7%E9%80%8F%E7%82%B9%E8%AF%84%E5%A4%8D%E8%81%945%E5%88%B0%E5%BA%95%E7%83%82%E5%9C%A8%E5%93%AA",
-      "hot_value": 287488
+      "title": "原神胡桃单曲嗷真最终版",
+      "link": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E8%83%A1%E6%A1%83%E5%8D%95%E6%9B%B2%E5%97%B7%E7%9C%9F%E6%9C%80%E7%BB%88%E7%89%88",
+      "hot_value": 287660
     },
     {
       "title": "荣梓杉案件梳理",
@@ -145,14 +85,74 @@
       "hot_value": 287566
     },
     {
-      "title": "日本正式修订安保三文件",
-      "link": "https://search.bilibili.com/all?keyword=%E6%97%A5%E6%9C%AC%E6%AD%A3%E5%BC%8F%E4%BF%AE%E8%AE%A2%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6",
-      "hot_value": 287706
+      "title": "DDR6桌面端预计2030年推出",
+      "link": "https://search.bilibili.com/all?keyword=DDR6%E6%A1%8C%E9%9D%A2%E7%AB%AF%E9%A2%84%E8%AE%A12030%E5%B9%B4%E6%8E%A8%E5%87%BA",
+      "hot_value": 287757
     },
     {
-      "title": "王者国服选手挑战火影职业",
-      "link": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E8%80%85%E5%9B%BD%E6%9C%8D%E9%80%89%E6%89%8B%E6%8C%91%E6%88%98%E7%81%AB%E5%BD%B1%E8%81%8C%E4%B8%9A",
-      "hot_value": 287651
+      "title": "复联5漫威的绝望",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E6%BC%AB%E5%A8%81%E7%9A%84%E7%BB%9D%E6%9C%9B",
+      "hot_value": 287583
+    },
+    {
+      "title": "日食记回应未使用AI",
+      "link": "https://search.bilibili.com/all?keyword=%E6%97%A5%E9%A3%9F%E8%AE%B0%E5%9B%9E%E5%BA%94%E6%9C%AA%E4%BD%BF%E7%94%A8AI",
+      "hot_value": 287440
+    },
+    {
+      "title": "复联5的角色塑造为何突兀",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E7%9A%84%E8%A7%92%E8%89%B2%E5%A1%91%E9%80%A0%E4%B8%BA%E4%BD%95%E7%AA%81%E5%85%80",
+      "hot_value": 287737
+    },
+    {
+      "title": "对对子战神2026",
+      "link": "https://search.bilibili.com/all?keyword=%E5%AF%B9%E5%AF%B9%E5%AD%90%E6%88%98%E7%A5%9E2026",
+      "hot_value": 287712
+    },
+    {
+      "title": "这组实拍图震撼到被说一眼AI",
+      "link": "https://search.bilibili.com/all?keyword=%E8%BF%99%E7%BB%84%E5%AE%9E%E6%8B%8D%E5%9B%BE%E9%9C%87%E6%92%BC%E5%88%B0%E8%A2%AB%E8%AF%B4%E4%B8%80%E7%9C%BCAI",
+      "hot_value": 287718
+    },
+    {
+      "title": "年底内娱闹剧来袭",
+      "link": "https://search.bilibili.com/all?keyword=%E5%B9%B4%E5%BA%95%E5%86%85%E5%A8%B1%E9%97%B9%E5%89%A7%E6%9D%A5%E8%A2%AD",
+      "hot_value": 287716
+    },
+    {
+      "title": "毁灭大专什么梗",
+      "link": "https://search.bilibili.com/all?keyword=%E6%AF%81%E7%81%AD%E5%A4%A7%E4%B8%93%E4%BB%80%E4%B9%88%E6%A2%97",
+      "hot_value": 287709
+    },
+    {
+      "title": "拉宏桑走到欧洲了",
+      "link": "https://search.bilibili.com/all?keyword=%E6%8B%89%E5%AE%8F%E6%A1%91%E8%B5%B0%E5%88%B0%E6%AC%A7%E6%B4%B2%E4%BA%86",
+      "hot_value": 287751
+    },
+    {
+      "title": "毛不易许飞滚滚红尘宿命感拉满",
+      "link": "https://search.bilibili.com/all?keyword=%E6%AF%9B%E4%B8%8D%E6%98%93%E8%AE%B8%E9%A3%9E%E6%BB%9A%E6%BB%9A%E7%BA%A2%E5%B0%98%E5%AE%BF%E5%91%BD%E6%84%9F%E6%8B%89%E6%BB%A1",
+      "hot_value": 287749
+    },
+    {
+      "title": "全剧透点评复联5到底烂在哪",
+      "link": "https://search.bilibili.com/all?keyword=%E5%85%A8%E5%89%A7%E9%80%8F%E7%82%B9%E8%AF%84%E5%A4%8D%E8%81%945%E5%88%B0%E5%BA%95%E7%83%82%E5%9C%A8%E5%93%AA",
+      "hot_value": 287488
+    },
+    {
+      "title": "第五人格COA10狱城狂欢",
+      "link": "https://search.bilibili.com/all?keyword=%E7%AC%AC%E4%BA%94%E4%BA%BA%E6%A0%BCCOA10%E7%8B%B1%E5%9F%8E%E7%8B%82%E6%AC%A2",
+      "hot_value": 287659
+    },
+    {
+      "title": "B站跨年五月天阿信笑忘歌",
+      "link": "https://search.bilibili.com/all?keyword=B%E7%AB%99%E8%B7%A8%E5%B9%B4%E4%BA%94%E6%9C%88%E5%A4%A9%E9%98%BF%E4%BF%A1%E7%AC%91%E5%BF%98%E6%AD%8C",
+      "hot_value": 287741
+    },
+    {
+      "title": "江淮集团召回部分尊界汽车",
+      "link": "https://search.bilibili.com/all?keyword=%E6%B1%9F%E6%B7%AE%E9%9B%86%E5%9B%A2%E5%8F%AC%E5%9B%9E%E9%83%A8%E5%88%86%E5%B0%8A%E7%95%8C%E6%B1%BD%E8%BD%A6",
+      "hot_value": 287739
     }
   ]
 }
