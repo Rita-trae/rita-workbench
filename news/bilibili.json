@@ -2,7 +2,7 @@
   "platform": "bilibili",
   "name": "B站",
   "emoji": "📺",
-  "updated_at": "2026-12-22T22:54:21+08:00",
+  "updated_at": "2026-12-23T04:45:25+08:00",
   "data": [
     {
       "title": "点击进入2026记忆宫殿",
@@ -15,94 +15,14 @@
       "hot_value": 288264
     },
     {
+      "title": "各大PC厂商库存创历史新高",
+      "link": "https://search.bilibili.com/all?keyword=%E5%90%84%E5%A4%A7PC%E5%8E%82%E5%95%86%E5%BA%93%E5%AD%98%E5%88%9B%E5%8E%86%E5%8F%B2%E6%96%B0%E9%AB%98",
+      "hot_value": 288273
+    },
+    {
       "title": "韩国年末盛典舞台锐评",
       "link": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E5%9B%BD%E5%B9%B4%E6%9C%AB%E7%9B%9B%E5%85%B8%E8%88%9E%E5%8F%B0%E9%94%90%E8%AF%84",
       "hot_value": 288254
-    },
-    {
-      "title": "AI圈为何掀起Claude退订潮",
-      "link": "https://search.bilibili.com/all?keyword=AI%E5%9C%88%E4%B8%BA%E4%BD%95%E6%8E%80%E8%B5%B7Claude%E9%80%80%E8%AE%A2%E6%BD%AE",
-      "hot_value": 288265
-    },
-    {
-      "title": "我国太阳能无人机为何被称为伪卫星",
-      "link": "https://search.bilibili.com/all?keyword=%E6%88%91%E5%9B%BD%E5%A4%AA%E9%98%B3%E8%83%BD%E6%97%A0%E4%BA%BA%E6%9C%BA%E4%B8%BA%E4%BD%95%E8%A2%AB%E7%A7%B0%E4%B8%BA%E4%BC%AA%E5%8D%AB%E6%98%9F",
-      "hot_value": 288247
-    },
-    {
-      "title": "复联5口碑争议下的另类解读",
-      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91%E4%BA%89%E8%AE%AE%E4%B8%8B%E7%9A%84%E5%8F%A6%E7%B1%BB%E8%A7%A3%E8%AF%BB",
-      "hot_value": 288269
-    },
-    {
-      "title": "BLG官宣Keshi加入",
-      "link": "https://search.bilibili.com/all?keyword=BLG%E5%AE%98%E5%AE%A3Keshi%E5%8A%A0%E5%85%A5",
-      "hot_value": 288249
-    },
-    {
-      "title": "联合国为何启用代理秘书长",
-      "link": "https://search.bilibili.com/all?keyword=%E8%81%94%E5%90%88%E5%9B%BD%E4%B8%BA%E4%BD%95%E5%90%AF%E7%94%A8%E4%BB%A3%E7%90%86%E7%A7%98%E4%B9%A6%E9%95%BF",
-      "hot_value": 288233
-    },
-    {
-      "title": "星舰为何能成功回收三代助推器",
-      "link": "https://search.bilibili.com/all?keyword=%E6%98%9F%E8%88%B0%E4%B8%BA%E4%BD%95%E8%83%BD%E6%88%90%E5%8A%9F%E5%9B%9E%E6%94%B6%E4%B8%89%E4%BB%A3%E5%8A%A9%E6%8E%A8%E5%99%A8",
-      "hot_value": 288272
-    },
-    {
-      "title": "贾冰开饭啦入驻B站",
-      "link": "https://search.bilibili.com/all?keyword=%E8%B4%BE%E5%86%B0%E5%BC%80%E9%A5%AD%E5%95%A6%E5%85%A5%E9%A9%BBB%E7%AB%99",
-      "hot_value": 288228
-    },
-    {
-      "title": "DeepSeek将向普通用户收费",
-      "link": "https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
-      "hot_value": 288130
-    },
-    {
-      "title": "冬至该听什么歌",
-      "link": "https://search.bilibili.com/all?keyword=%E5%86%AC%E8%87%B3%E8%AF%A5%E5%90%AC%E4%BB%80%E4%B9%88%E6%AD%8C",
-      "hot_value": 288136
-    },
-    {
-      "title": "用AI制作鬼灭三柱大战上弦之一",
-      "link": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E9%AC%BC%E7%81%AD%E4%B8%89%E6%9F%B1%E5%A4%A7%E6%88%98%E4%B8%8A%E5%BC%A6%E4%B9%8B%E4%B8%80",
-      "hot_value": 288213
-    },
-    {
-      "title": "王者赵怀真英雄品质升级",
-      "link": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E8%80%85%E8%B5%B5%E6%80%80%E7%9C%9F%E8%8B%B1%E9%9B%84%E5%93%81%E8%B4%A8%E5%8D%87%E7%BA%A7",
-      "hot_value": 288209
-    },
-    {
-      "title": "原神全角色二创手书",
-      "link": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%85%A8%E8%A7%92%E8%89%B2%E4%BA%8C%E5%88%9B%E6%89%8B%E4%B9%A6",
-      "hot_value": 287948
-    },
-    {
-      "title": "2026中国大模型年度报告",
-      "link": "https://search.bilibili.com/all?keyword=2026%E4%B8%AD%E5%9B%BD%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A",
-      "hot_value": 288210
-    },
-    {
-      "title": "杨瀚森时隔26天再登场",
-      "link": "https://search.bilibili.com/all?keyword=%E6%9D%A8%E7%80%9A%E6%A3%AE%E6%97%B6%E9%9A%9426%E5%A4%A9%E5%86%8D%E7%99%BB%E5%9C%BA",
-      "hot_value": 288157
-    },
-    {
-      "title": "年度烂片金菊花颁奖典礼",
-      "link": "https://search.bilibili.com/all?keyword=%E5%B9%B4%E5%BA%A6%E7%83%82%E7%89%87%E9%87%91%E8%8F%8A%E8%8A%B1%E9%A2%81%E5%A5%96%E5%85%B8%E7%A4%BC",
-      "hot_value": 288099
-    },
-    {
-      "title": "记者世界回顾2026巴以冲突",
-      "link": "https://search.bilibili.com/all?keyword=%E8%AE%B0%E8%80%85%E4%B8%96%E7%95%8C%E5%9B%9E%E9%A1%BE2026%E5%B7%B4%E4%BB%A5%E5%86%B2%E7%AA%81",
-      "hot_value": 288253
-    },
-    {
-      "title": "如果灭霸想请一天病假",
-      "link": "https://search.bilibili.com/all?keyword=%E5%A6%82%E6%9E%9C%E7%81%AD%E9%9C%B8%E6%83%B3%E8%AF%B7%E4%B8%80%E5%A4%A9%E7%97%85%E5%81%87",
-      "hot_value": 288184
     },
     {
       "title": "Kelly Clarkson来B站了",
@@ -110,14 +30,34 @@
       "hot_value": 288180
     },
     {
-      "title": "004或成史上最大核动力航母",
-      "link": "https://search.bilibili.com/all?keyword=004%E6%88%96%E6%88%90%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%A4%A7%E6%A0%B8%E5%8A%A8%E5%8A%9B%E8%88%AA%E6%AF%8D",
-      "hot_value": 288085
+      "title": "4000人投过票的年度最难听KPOP",
+      "link": "https://search.bilibili.com/all?keyword=4000%E4%BA%BA%E6%8A%95%E8%BF%87%E7%A5%A8%E7%9A%84%E5%B9%B4%E5%BA%A6%E6%9C%80%E9%9A%BE%E5%90%ACKPOP",
+      "hot_value": 288251
     },
     {
-      "title": "破解复联5洛基为何救美队",
-      "link": "https://search.bilibili.com/all?keyword=%E7%A0%B4%E8%A7%A3%E5%A4%8D%E8%81%945%E6%B4%9B%E5%9F%BA%E4%B8%BA%E4%BD%95%E6%95%91%E7%BE%8E%E9%98%9F",
-      "hot_value": 288145
+      "title": "英超切尔西0-2十人维拉",
+      "link": "https://search.bilibili.com/all?keyword=%E8%8B%B1%E8%B6%85%E5%88%87%E5%B0%94%E8%A5%BF0-2%E5%8D%81%E4%BA%BA%E7%BB%B4%E6%8B%89",
+      "hot_value": 288126
+    },
+    {
+      "title": "星舰第16飞首次捕获V3助推器",
+      "link": "https://search.bilibili.com/all?keyword=%E6%98%9F%E8%88%B0%E7%AC%AC16%E9%A3%9E%E9%A6%96%E6%AC%A1%E6%8D%95%E8%8E%B7V3%E5%8A%A9%E6%8E%A8%E5%99%A8",
+      "hot_value": 288149
+    },
+    {
+      "title": "2027VCTCN启点赛抽签出炉",
+      "link": "https://search.bilibili.com/all?keyword=2027VCTCN%E5%90%AF%E7%82%B9%E8%B5%9B%E6%8A%BD%E7%AD%BE%E5%87%BA%E7%82%89",
+      "hot_value": 288248
+    },
+    {
+      "title": "联合国为何启用代理秘书长",
+      "link": "https://search.bilibili.com/all?keyword=%E8%81%94%E5%90%88%E5%9B%BD%E4%B8%BA%E4%BD%95%E5%90%AF%E7%94%A8%E4%BB%A3%E7%90%86%E7%A7%98%E4%B9%A6%E9%95%BF",
+      "hot_value": 288233
+    },
+    {
+      "title": "DeepSeek将向普通用户收费",
+      "link": "https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
+      "hot_value": 288130
     },
     {
       "title": "2026国足新星年终总结",
@@ -125,34 +65,94 @@
       "hot_value": 288246
     },
     {
-      "title": "苏州人的拷冬酿酒是什么",
-      "link": "https://search.bilibili.com/all?keyword=%E8%8B%8F%E5%B7%9E%E4%BA%BA%E7%9A%84%E6%8B%B7%E5%86%AC%E9%85%BF%E9%85%92%E6%98%AF%E4%BB%80%E4%B9%88",
-      "hot_value": 288148
+      "title": "蔡琴来B站了",
+      "link": "https://search.bilibili.com/all?keyword=%E8%94%A1%E7%90%B4%E6%9D%A5B%E7%AB%99%E4%BA%86",
+      "hot_value": 288151
     },
     {
-      "title": "摸老师测评脆皮捏捏",
-      "link": "https://search.bilibili.com/all?keyword=%E6%91%B8%E8%80%81%E5%B8%88%E6%B5%8B%E8%AF%84%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F",
-      "hot_value": 288171
+      "title": "诺里教练不用杨瀚森引质疑",
+      "link": "https://search.bilibili.com/all?keyword=%E8%AF%BA%E9%87%8C%E6%95%99%E7%BB%83%E4%B8%8D%E7%94%A8%E6%9D%A8%E7%80%9A%E6%A3%AE%E5%BC%95%E8%B4%A8%E7%96%91",
+      "hot_value": 288236
     },
     {
-      "title": "4000人投过票的年度最难听KPOP",
-      "link": "https://search.bilibili.com/all?keyword=4000%E4%BA%BA%E6%8A%95%E8%BF%87%E7%A5%A8%E7%9A%84%E5%B9%B4%E5%BA%A6%E6%9C%80%E9%9A%BE%E5%90%ACKPOP",
-      "hot_value": 288251
+      "title": "76人近6战5败",
+      "link": "https://search.bilibili.com/all?keyword=76%E4%BA%BA%E8%BF%916%E6%88%985%E8%B4%A5",
+      "hot_value": 288154
     },
     {
-      "title": "哈利波特但父母是沈腾马丽",
-      "link": "https://search.bilibili.com/all?keyword=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E4%BD%86%E7%88%B6%E6%AF%8D%E6%98%AF%E6%B2%88%E8%85%BE%E9%A9%AC%E4%B8%BD",
-      "hot_value": 288268
+      "title": "为什么杜兰特会被耐克放弃",
+      "link": "https://search.bilibili.com/all?keyword=%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9D%9C%E5%85%B0%E7%89%B9%E4%BC%9A%E8%A2%AB%E8%80%90%E5%85%8B%E6%94%BE%E5%BC%83",
+      "hot_value": 288172
     },
     {
-      "title": "GPT纯选项推理四级答案",
-      "link": "https://search.bilibili.com/all?keyword=GPT%E7%BA%AF%E9%80%89%E9%A1%B9%E6%8E%A8%E7%90%86%E5%9B%9B%E7%BA%A7%E7%AD%94%E6%A1%88",
-      "hot_value": 288267
+      "title": "耐克宣布解约杜兰特",
+      "link": "https://search.bilibili.com/all?keyword=%E8%80%90%E5%85%8B%E5%AE%A3%E5%B8%83%E8%A7%A3%E7%BA%A6%E6%9D%9C%E5%85%B0%E7%89%B9",
+      "hot_value": 288127
     },
     {
-      "title": "终末地2.0线下试玩报告",
-      "link": "https://search.bilibili.com/all?keyword=%E7%BB%88%E6%9C%AB%E5%9C%B02.0%E7%BA%BF%E4%B8%8B%E8%AF%95%E7%8E%A9%E6%8A%A5%E5%91%8A",
-      "hot_value": 288203
+      "title": "JasonMraz马叔入驻B站",
+      "link": "https://search.bilibili.com/all?keyword=JasonMraz%E9%A9%AC%E5%8F%94%E5%85%A5%E9%A9%BBB%E7%AB%99",
+      "hot_value": 288239
+    },
+    {
+      "title": "詹姆斯首节三分4投全中",
+      "link": "https://search.bilibili.com/all?keyword=%E8%A9%B9%E5%A7%86%E6%96%AF%E9%A6%96%E8%8A%82%E4%B8%89%E5%88%864%E6%8A%95%E5%85%A8%E4%B8%AD",
+      "hot_value": 288138
+    },
+    {
+      "title": "浏阳烟花厂爆炸事故更多细节披露",
+      "link": "https://search.bilibili.com/all?keyword=%E6%B5%8F%E9%98%B3%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E6%9B%B4%E5%A4%9A%E7%BB%86%E8%8A%82%E6%8A%AB%E9%9C%B2",
+      "hot_value": 288259
+    },
+    {
+      "title": "樊振东2026精彩对决全收录",
+      "link": "https://search.bilibili.com/all?keyword=%E6%A8%8A%E6%8C%AF%E4%B8%9C2026%E7%B2%BE%E5%BD%A9%E5%AF%B9%E5%86%B3%E5%85%A8%E6%94%B6%E5%BD%95",
+      "hot_value": 288188
+    },
+    {
+      "title": "杨瀚森回归篮下强攻",
+      "link": "https://search.bilibili.com/all?keyword=%E6%9D%A8%E7%80%9A%E6%A3%AE%E5%9B%9E%E5%BD%92%E7%AF%AE%E4%B8%8B%E5%BC%BA%E6%94%BB",
+      "hot_value": 288170
+    },
+    {
+      "title": "Kimi发布首个Flash模型",
+      "link": "https://search.bilibili.com/all?keyword=Kimi%E5%8F%91%E5%B8%83%E9%A6%96%E4%B8%AAFlash%E6%A8%A1%E5%9E%8B",
+      "hot_value": 288152
+    },
+    {
+      "title": "浏阳烟花厂爆炸事故调查报告公布",
+      "link": "https://search.bilibili.com/all?keyword=%E6%B5%8F%E9%98%B3%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A%E5%85%AC%E5%B8%83",
+      "hot_value": 288222
+    },
+    {
+      "title": "根本没有这样的复联",
+      "link": "https://search.bilibili.com/all?keyword=%E6%A0%B9%E6%9C%AC%E6%B2%A1%E6%9C%89%E8%BF%99%E6%A0%B7%E7%9A%84%E5%A4%8D%E8%81%94",
+      "hot_value": 288274
+    },
+    {
+      "title": "天后Kelly在线re周深跨年舞台",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%A9%E5%90%8EKelly%E5%9C%A8%E7%BA%BFre%E5%91%A8%E6%B7%B1%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0",
+      "hot_value": 288235
+    },
+    {
+      "title": "中方将全力支持联合国代理秘书长",
+      "link": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E6%96%B9%E5%B0%86%E5%85%A8%E5%8A%9B%E6%94%AF%E6%8C%81%E8%81%94%E5%90%88%E5%9B%BD%E4%BB%A3%E7%90%86%E7%A7%98%E4%B9%A6%E9%95%BF",
+      "hot_value": 288140
+    },
+    {
+      "title": "东契奇39分助湖人险胜步行者",
+      "link": "https://search.bilibili.com/all?keyword=%E4%B8%9C%E5%A5%91%E5%A5%8739%E5%88%86%E5%8A%A9%E6%B9%96%E4%BA%BA%E9%99%A9%E8%83%9C%E6%AD%A5%E8%A1%8C%E8%80%85",
+      "hot_value": 288179
+    },
+    {
+      "title": "杨瀚森时隔26天再登场",
+      "link": "https://search.bilibili.com/all?keyword=%E6%9D%A8%E7%80%9A%E6%A3%AE%E6%97%B6%E9%9A%9426%E5%A4%A9%E5%86%8D%E7%99%BB%E5%9C%BA",
+      "hot_value": 288157
+    },
+    {
+      "title": "竖屏男主马小宇来清横屏库存了",
+      "link": "https://search.bilibili.com/all?keyword=%E7%AB%96%E5%B1%8F%E7%94%B7%E4%B8%BB%E9%A9%AC%E5%B0%8F%E5%AE%87%E6%9D%A5%E6%B8%85%E6%A8%AA%E5%B1%8F%E5%BA%93%E5%AD%98%E4%BA%86",
+      "hot_value": 288198
     }
   ]
 }
