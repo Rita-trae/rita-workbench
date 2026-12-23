@@ -2,7 +2,7 @@
   "platform": "thepaper",
   "name": "澎湃",
   "emoji": "📰",
-  "updated_at": "2026-12-23T04:45:28+08:00",
+  "updated_at": "2026-12-23T09:12:06+08:00",
   "data": [
     {
       "title": "2026超强厄尔尼诺年终观察｜一粒米的警示",
@@ -30,11 +30,6 @@
       "hot_value": 0
     },
     {
-      "title": "安理会通过决议，推荐波拉德担任联合国代理秘书长",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34757278",
-      "hot_value": 0
-    },
-    {
       "title": "中国乒协：周雨比赛中两次摔拍并对裁判员出言不逊，被禁赛1年",
       "link": "https://www.thepaper.cn/newsDetail_forward_34761188",
       "hot_value": 0
@@ -42,11 +37,6 @@
     {
       "title": "成都市民称在河道内挖到铜钱，官方：属文物，请31日前主动上交",
       "link": "https://www.thepaper.cn/newsDetail_forward_34758621",
-      "hot_value": 0
-    },
-    {
-      "title": "马上评｜不必制造“本研倒挂”焦虑，研究生自有价值",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34752537",
       "hot_value": 0
     },
     {
@@ -70,18 +60,13 @@
       "hot_value": 0
     },
     {
-      "title": "AI用一句话就能生成游戏，游戏人在激动什么、又在担心什么",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34752256",
+      "title": "马上评｜恶意差评攻击，能不能定“破坏生产经营罪”？",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34761510",
       "hot_value": 0
     },
     {
       "title": "从《乡下人的悲歌》到跳船甩锅，2028年万斯还有戏吗？｜907编辑部",
       "link": "https://www.thepaper.cn/newsDetail_forward_34762404",
-      "hot_value": 0
-    },
-    {
-      "title": "马斯克点股成金，濒临倒闭德国小厂股价涨了33倍：订单真能兑现吗？",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34762805",
       "hot_value": 0
     },
     {
@@ -100,8 +85,23 @@
       "hot_value": 0
     },
     {
-      "title": "从天龙山造像到子弹库帛书，流失文物追索成果在国博展示三个月",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34756836",
+      "title": "从“扶贫中”到“你为什么不知道”：信息差如何变成评判权",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34752971",
+      "hot_value": 0
+    },
+    {
+      "title": "视频丨辽宁舰编队刷新长周期海上部署纪录，哪些实战能力迎来新跃升？",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34763535",
+      "hot_value": 0
+    },
+    {
+      "title": "马斯克点股成金，濒临倒闭德国小厂股价涨了33倍：订单真能兑现吗？",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34762805",
+      "hot_value": 0
+    },
+    {
+      "title": "以色列新总理首访美国，特朗普能给多少“安全感”？",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34762409",
       "hot_value": 0
     }
   ]
