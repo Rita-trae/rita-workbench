@@ -2,11 +2,21 @@
   "platform": "thepaper",
   "name": "澎湃",
   "emoji": "📰",
-  "updated_at": "2026-12-24T23:01:23+08:00",
+  "updated_at": "2026-12-25T04:41:08+08:00",
   "data": [
+    {
+      "title": "孟加拉国官宣从中国采购歼-10CE战机，据披露数量为20架",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34777651",
+      "hot_value": 0
+    },
     {
       "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
       "link": "https://www.thepaper.cn/newsDetail_forward_34774249",
+      "hot_value": 0
+    },
+    {
+      "title": "一牧场女工的慢性布病之困：不能劳动，却无法认定劳动能力障碍等级",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34778310",
       "hot_value": 0
     },
     {
@@ -15,18 +25,8 @@
       "hot_value": 0
     },
     {
-      "title": "孟加拉国官宣从中国采购歼-10CE战机，据披露数量为20架",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34777651",
-      "hot_value": 0
-    },
-    {
       "title": "日本前自卫官被判18个月监禁，自称受“神明”指引持刀闯中国使馆",
       "link": "https://www.thepaper.cn/newsDetail_forward_34774596",
-      "hot_value": 0
-    },
-    {
-      "title": "马上评｜冬天穿短袖工装，魏家凉皮别对员工太“凉”",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34775262",
       "hot_value": 0
     },
     {
@@ -35,13 +35,13 @@
       "hot_value": 0
     },
     {
-      "title": "今年育儿补贴已发放超过2900万人，明年1月4日开启新一年度申请",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34773970",
+      "title": "马上评｜冬天穿短袖工装，魏家凉皮别对员工太“凉”",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34775262",
       "hot_value": 0
     },
     {
-      "title": "湖南衡阳一高中生迟到被罚深蹲后住院：校方承诺承担相关费用",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34772451",
+      "title": "今年育儿补贴已发放超过2900万人，明年1月4日开启新一年度申请",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34773970",
       "hot_value": 0
     },
     {
@@ -80,18 +80,8 @@
       "hot_value": 0
     },
     {
-      "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34776027",
-      "hot_value": 0
-    },
-    {
-      "title": "西安市召开领导干部会议，李九红表态：完全拥护、坚决服从组织决定",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34776025",
-      "hot_value": 0
-    },
-    {
-      "title": "交通运输部再启台湾岛以东海域海上执法",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34774807",
+      "title": "实测7款国产大模型写年终总结，AI能读懂你的工作吗",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34592399",
       "hot_value": 0
     },
     {
@@ -100,8 +90,18 @@
       "hot_value": 0
     },
     {
-      "title": "山西新绛德鑫化工发生爆炸，曾多次被查出问题隐患",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34776612",
+      "title": "巴西就1964年军政府时期迫害9名中国公民正式道歉",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34779019",
+      "hot_value": 0
+    },
+    {
+      "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34776027",
+      "hot_value": 0
+    },
+    {
+      "title": "西安市召开领导干部会议，李九红表态：完全拥护、坚决服从组织决定",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34776025",
       "hot_value": 0
     }
   ]
