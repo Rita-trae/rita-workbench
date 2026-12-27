@@ -2,8 +2,13 @@
   "platform": "thepaper",
   "name": "澎湃",
   "emoji": "📰",
-  "updated_at": "2026-12-28T04:09:09+08:00",
+  "updated_at": "2026-12-28T07:58:20+08:00",
   "data": [
+    {
+      "title": "江西省委原常委、原常务副省长任珠峰被查",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34798190",
+      "hot_value": 0
+    },
     {
       "title": "澎湃评论年终策划︱在“奇点”到来之前，主动权仍在人类一边",
       "link": "https://www.thepaper.cn/newsDetail_forward_34796747",
@@ -12,6 +17,16 @@
     {
       "title": "澎湃评论年终策划︱笨拙如草木，也能穿越“功利”的泥沼",
       "link": "https://www.thepaper.cn/newsDetail_forward_34791490",
+      "hot_value": 0
+    },
+    {
+      "title": "言短意长｜每月750元餐费月底自动清零？学校的回应难服众",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34798664",
+      "hot_value": 0
+    },
+    {
+      "title": "央视曝光多家酒厂偷排废水：有农田发黑撂荒，村民“臭到不敢开窗”",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34798293",
       "hot_value": 0
     },
     {
@@ -27,6 +42,11 @@
     {
       "title": "澎湃回声｜换新燃气表违规收费，四川梓潼已向545户退费45万余元",
       "link": "https://www.thepaper.cn/newsDetail_forward_34796281",
+      "hot_value": 0
+    },
+    {
+      "title": "商务部：对美两起贸易壁垒调查结论将适时公布",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34797541",
       "hot_value": 0
     },
     {
@@ -75,33 +95,13 @@
       "hot_value": 0
     },
     {
-      "title": "江西省委原常委、原常务副省长任珠峰被查",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34798190",
-      "hot_value": 0
-    },
-    {
       "title": "沪市主板本周超60家公司释放积极信号，29份“提质增效重回报”2.0方案出炉",
       "link": "https://www.thepaper.cn/newsDetail_forward_34797732",
       "hot_value": 0
     },
     {
-      "title": "上海今晨气温创今年新低：市区-1.7℃，崇明-6.9℃",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34796468",
-      "hot_value": 0
-    },
-    {
-      "title": "2026年度AI相关思想事件盘点：技术繁荣，文化沉沦？",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34730185",
-      "hot_value": 0
-    },
-    {
-      "title": "商务部：对美两起贸易壁垒调查结论将适时公布",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34797541",
-      "hot_value": 0
-    },
-    {
-      "title": "美军机集结路线曝光，古巴领导人：在做准备，不会措手不及",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34796711",
+      "title": "两次摔拍并对裁判员出言不逊被处理，周雨发文道歉",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34798835",
       "hot_value": 0
     }
   ]
