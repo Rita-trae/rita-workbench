@@ -2,8 +2,13 @@
   "platform": "thepaper",
   "name": "澎湃",
   "emoji": "📰",
-  "updated_at": "2026-12-27T23:41:50+08:00",
+  "updated_at": "2026-12-28T04:09:09+08:00",
   "data": [
+    {
+      "title": "澎湃评论年终策划︱在“奇点”到来之前，主动权仍在人类一边",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34796747",
+      "hot_value": 0
+    },
     {
       "title": "澎湃评论年终策划︱笨拙如草木，也能穿越“功利”的泥沼",
       "link": "https://www.thepaper.cn/newsDetail_forward_34791490",
@@ -17,11 +22,6 @@
     {
       "title": "捐给秋霞圃公园的祖传瓷器不见了？官方通报：会同相关部门开展联合调查",
       "link": "https://www.thepaper.cn/newsDetail_forward_34796367",
-      "hot_value": 0
-    },
-    {
-      "title": "澎湃评论年终策划︱在“奇点”到来之前，主动权仍在人类一边",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34796747",
       "hot_value": 0
     },
     {
@@ -65,6 +65,26 @@
       "hot_value": 0
     },
     {
+      "title": "被忽视的战场2026｜美以伊战争隐秘战线：伊拉克最年轻总理“出刀”",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34777403",
+      "hot_value": 0
+    },
+    {
+      "title": "上海书评周刊",
+      "link": "https://www.thepaper.cn/newsDetail_forward_2006977",
+      "hot_value": 0
+    },
+    {
+      "title": "江西省委原常委、原常务副省长任珠峰被查",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34798190",
+      "hot_value": 0
+    },
+    {
+      "title": "沪市主板本周超60家公司释放积极信号，29份“提质增效重回报”2.0方案出炉",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34797732",
+      "hot_value": 0
+    },
+    {
       "title": "上海今晨气温创今年新低：市区-1.7℃，崇明-6.9℃",
       "link": "https://www.thepaper.cn/newsDetail_forward_34796468",
       "hot_value": 0
@@ -75,33 +95,13 @@
       "hot_value": 0
     },
     {
-      "title": "美军机集结路线曝光，古巴领导人：在做准备，不会措手不及",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34796711",
-      "hot_value": 0
-    },
-    {
       "title": "商务部：对美两起贸易壁垒调查结论将适时公布",
       "link": "https://www.thepaper.cn/newsDetail_forward_34797541",
       "hot_value": 0
     },
     {
-      "title": "美联邦航空局对飞往迈阿密航班实施管制措施",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34794608",
-      "hot_value": 0
-    },
-    {
-      "title": "塞尔维亚举行总统选举：投票于27日7时开始，将于20时结束",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34797032",
-      "hot_value": 0
-    },
-    {
-      "title": "明起上海至北京更快了！京沪高铁一站直达，全程4小时08分",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34797405",
-      "hot_value": 0
-    },
-    {
-      "title": "江西省委原常委、原常务副省长任珠峰被查",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34798190",
+      "title": "美军机集结路线曝光，古巴领导人：在做准备，不会措手不及",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34796711",
       "hot_value": 0
     }
   ]
