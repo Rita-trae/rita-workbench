@@ -2,22 +2,42 @@
   "platform": "bilibili",
   "name": "B站",
   "emoji": "📺",
-  "updated_at": "2026-12-30T18:31:26+08:00",
+  "updated_at": "2026-12-31T02:06:33+08:00",
   "data": [
     {
-      "title": "于谦祝你2027新年必发财",
-      "link": "https://search.bilibili.com/all?keyword=%E4%BA%8E%E8%B0%A6%E7%A5%9D%E4%BD%A02027%E6%96%B0%E5%B9%B4%E5%BF%85%E5%8F%91%E8%B4%A2",
-      "hot_value": 289406
+      "title": "多款RTX显卡实现开核",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%9A%E6%AC%BERTX%E6%98%BE%E5%8D%A1%E5%AE%9E%E7%8E%B0%E5%BC%80%E6%A0%B8",
+      "hot_value": 289448
     },
     {
-      "title": "原神特别EP雪落MV",
-      "link": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E7%89%B9%E5%88%ABEP%E9%9B%AA%E8%90%BDMV",
-      "hot_value": 289345
+      "title": "拆解AI打假论文背后利益链",
+      "link": "https://search.bilibili.com/all?keyword=%E6%8B%86%E8%A7%A3AI%E6%89%93%E5%81%87%E8%AE%BA%E6%96%87%E8%83%8C%E5%90%8E%E5%88%A9%E7%9B%8A%E9%93%BE",
+      "hot_value": 289343
     },
     {
-      "title": "AI为何能威胁现代密码学",
-      "link": "https://search.bilibili.com/all?keyword=AI%E4%B8%BA%E4%BD%95%E8%83%BD%E5%A8%81%E8%83%81%E7%8E%B0%E4%BB%A3%E5%AF%86%E7%A0%81%E5%AD%A6",
-      "hot_value": 289410
+      "title": "Anthropic研究员为何惹众怒",
+      "link": "https://search.bilibili.com/all?keyword=Anthropic%E7%A0%94%E7%A9%B6%E5%91%98%E4%B8%BA%E4%BD%95%E6%83%B9%E4%BC%97%E6%80%92",
+      "hot_value": 289404
+    },
+    {
+      "title": "重庆狼队 北京WB",
+      "link": "https://search.bilibili.com/all?keyword=%E9%87%8D%E5%BA%86%E7%8B%BC%E9%98%9F%20%E5%8C%97%E4%BA%ACWB",
+      "hot_value": 289425
+    },
+    {
+      "title": "谷歌两款Gemini 4代码被盗",
+      "link": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E4%B8%A4%E6%AC%BEGemini%204%E4%BB%A3%E7%A0%81%E8%A2%AB%E7%9B%97",
+      "hot_value": 289412
+    },
+    {
+      "title": "绝区零世界观pv",
+      "link": "https://search.bilibili.com/all?keyword=%E7%BB%9D%E5%8C%BA%E9%9B%B6%E4%B8%96%E7%95%8C%E8%A7%82pv",
+      "hot_value": 289434
+    },
+    {
+      "title": "B站跨晚终极预告来了",
+      "link": "https://search.bilibili.com/all?keyword=B%E7%AB%99%E8%B7%A8%E6%99%9A%E7%BB%88%E6%9E%81%E9%A2%84%E5%91%8A%E6%9D%A5%E4%BA%86",
+      "hot_value": 289348
     },
     {
       "title": "成都AG超玩会 长沙TES.A",
@@ -25,34 +45,14 @@
       "hot_value": 289401
     },
     {
-      "title": "Anthropic为何成吨扫描销毁书籍",
-      "link": "https://search.bilibili.com/all?keyword=Anthropic%E4%B8%BA%E4%BD%95%E6%88%90%E5%90%A8%E6%89%AB%E6%8F%8F%E9%94%80%E6%AF%81%E4%B9%A6%E7%B1%8D",
-      "hot_value": 289402
+      "title": "于谦祝你2027新年必发财",
+      "link": "https://search.bilibili.com/all?keyword=%E4%BA%8E%E8%B0%A6%E7%A5%9D%E4%BD%A02027%E6%96%B0%E5%B9%B4%E5%BF%85%E5%8F%91%E8%B4%A2",
+      "hot_value": 289406
     },
     {
-      "title": "UP主自制动画爱死亡幽灵",
-      "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E8%87%AA%E5%88%B6%E5%8A%A8%E7%94%BB%E7%88%B1%E6%AD%BB%E4%BA%A1%E5%B9%BD%E7%81%B5",
-      "hot_value": 289377
-    },
-    {
-      "title": "西安WE 深圳DYG",
-      "link": "https://search.bilibili.com/all?keyword=%E8%A5%BF%E5%AE%89WE%20%E6%B7%B1%E5%9C%B3DYG",
-      "hot_value": 289361
-    },
-    {
-      "title": "切尔诺贝利现在怎么样了",
-      "link": "https://search.bilibili.com/all?keyword=%E5%88%87%E5%B0%94%E8%AF%BA%E8%B4%9D%E5%88%A9%E7%8E%B0%E5%9C%A8%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86",
-      "hot_value": 289378
-    },
-    {
-      "title": "三体短篇集思想钢印",
-      "link": "https://search.bilibili.com/all?keyword=%E4%B8%89%E4%BD%93%E7%9F%AD%E7%AF%87%E9%9B%86%E6%80%9D%E6%83%B3%E9%92%A2%E5%8D%B0",
-      "hot_value": 289351
-    },
-    {
-      "title": "IVL秋季赛",
-      "link": "https://search.bilibili.com/all?keyword=IVL%E7%A7%8B%E5%AD%A3%E8%B5%9B",
-      "hot_value": 289291
+      "title": "2026年度热歌热梗串烧",
+      "link": "https://search.bilibili.com/all?keyword=2026%E5%B9%B4%E5%BA%A6%E7%83%AD%E6%AD%8C%E7%83%AD%E6%A2%97%E4%B8%B2%E7%83%A7",
+      "hot_value": 289428
     },
     {
       "title": "蛋仔羊村系列更新了",
@@ -60,14 +60,29 @@
       "hot_value": 289411
     },
     {
-      "title": "追梦浓眉互换东家谁赚了",
-      "link": "https://search.bilibili.com/all?keyword=%E8%BF%BD%E6%A2%A6%E6%B5%93%E7%9C%89%E4%BA%92%E6%8D%A2%E4%B8%9C%E5%AE%B6%E8%B0%81%E8%B5%9A%E4%BA%86",
-      "hot_value": 289394
+      "title": "复盘2026年AI数学能力进展",
+      "link": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E7%9B%982026%E5%B9%B4AI%E6%95%B0%E5%AD%A6%E8%83%BD%E5%8A%9B%E8%BF%9B%E5%B1%95",
+      "hot_value": 289423
     },
     {
-      "title": "周杰伦新年单曲MV上线",
-      "link": "https://search.bilibili.com/all?keyword=%E5%91%A8%E6%9D%B0%E4%BC%A6%E6%96%B0%E5%B9%B4%E5%8D%95%E6%9B%B2MV%E4%B8%8A%E7%BA%BF",
-      "hot_value": 289332
+      "title": "CS2年度UP主TOP50数据雷达图",
+      "link": "https://search.bilibili.com/all?keyword=CS2%E5%B9%B4%E5%BA%A6UP%E4%B8%BBTOP50%E6%95%B0%E6%8D%AE%E9%9B%B7%E8%BE%BE%E5%9B%BE",
+      "hot_value": 289367
+    },
+    {
+      "title": "西安WE 深圳DYG",
+      "link": "https://search.bilibili.com/all?keyword=%E8%A5%BF%E5%AE%89WE%20%E6%B7%B1%E5%9C%B3DYG",
+      "hot_value": 289361
+    },
+    {
+      "title": "2027俄乌战争将走向何方",
+      "link": "https://search.bilibili.com/all?keyword=2027%E4%BF%84%E4%B9%8C%E6%88%98%E4%BA%89%E5%B0%86%E8%B5%B0%E5%90%91%E4%BD%95%E6%96%B9",
+      "hot_value": 289426
+    },
+    {
+      "title": "三体短篇集思想钢印",
+      "link": "https://search.bilibili.com/all?keyword=%E4%B8%89%E4%BD%93%E7%9F%AD%E7%AF%87%E9%9B%86%E6%80%9D%E6%83%B3%E9%92%A2%E5%8D%B0",
+      "hot_value": 289351
     },
     {
       "title": "勇士具备争冠实力了吗",
@@ -75,34 +90,14 @@
       "hot_value": 289342
     },
     {
-      "title": "驻美记者回顾2026美国变局",
-      "link": "https://search.bilibili.com/all?keyword=%E9%A9%BB%E7%BE%8E%E8%AE%B0%E8%80%85%E5%9B%9E%E9%A1%BE2026%E7%BE%8E%E5%9B%BD%E5%8F%98%E5%B1%80",
-      "hot_value": 289398
+      "title": "欣小萌再战东北洗浴文化",
+      "link": "https://search.bilibili.com/all?keyword=%E6%AC%A3%E5%B0%8F%E8%90%8C%E5%86%8D%E6%88%98%E4%B8%9C%E5%8C%97%E6%B4%97%E6%B5%B4%E6%96%87%E5%8C%96",
+      "hot_value": 289362
     },
     {
-      "title": "弗拉格率独行侠豪取五连胜",
-      "link": "https://search.bilibili.com/all?keyword=%E5%BC%97%E6%8B%89%E6%A0%BC%E7%8E%87%E7%8B%AC%E8%A1%8C%E4%BE%A0%E8%B1%AA%E5%8F%96%E4%BA%94%E8%BF%9E%E8%83%9C",
-      "hot_value": 289388
-    },
-    {
-      "title": "吴磊雪原露营帐篷里吃火锅",
-      "link": "https://search.bilibili.com/all?keyword=%E5%90%B4%E7%A3%8A%E9%9B%AA%E5%8E%9F%E9%9C%B2%E8%90%A5%E5%B8%90%E7%AF%B7%E9%87%8C%E5%90%83%E7%81%AB%E9%94%85",
-      "hot_value": 289349
-    },
-    {
-      "title": "童年国漫高燃混剪",
-      "link": "https://search.bilibili.com/all?keyword=%E7%AB%A5%E5%B9%B4%E5%9B%BD%E6%BC%AB%E9%AB%98%E7%87%83%E6%B7%B7%E5%89%AA",
-      "hot_value": 289304
-    },
-    {
-      "title": "UP主原创志怪动画成仙",
-      "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E5%8E%9F%E5%88%9B%E5%BF%97%E6%80%AA%E5%8A%A8%E7%94%BB%E6%88%90%E4%BB%99",
-      "hot_value": 289307
-    },
-    {
-      "title": "2026年度时刻高燃混剪",
-      "link": "https://search.bilibili.com/all?keyword=2026%E5%B9%B4%E5%BA%A6%E6%97%B6%E5%88%BB%E9%AB%98%E7%87%83%E6%B7%B7%E5%89%AA",
-      "hot_value": 289282
+      "title": "黎曼猜想成国产AI训练素材",
+      "link": "https://search.bilibili.com/all?keyword=%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E6%88%90%E5%9B%BD%E4%BA%A7AI%E8%AE%AD%E7%BB%83%E7%B4%A0%E6%9D%90",
+      "hot_value": 289314
     },
     {
       "title": "终极三国B站开播",
@@ -110,39 +105,39 @@
       "hot_value": 289356
     },
     {
+      "title": "UP主原创志怪动画成仙",
+      "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E5%8E%9F%E5%88%9B%E5%BF%97%E6%80%AA%E5%8A%A8%E7%94%BB%E6%88%90%E4%BB%99",
+      "hot_value": 289307
+    },
+    {
       "title": "埃及UP主怎么看替法老疼的人",
       "link": "https://search.bilibili.com/all?keyword=%E5%9F%83%E5%8F%8AUP%E4%B8%BB%E6%80%8E%E4%B9%88%E7%9C%8B%E6%9B%BF%E6%B3%95%E8%80%81%E7%96%BC%E7%9A%84%E4%BA%BA",
       "hot_value": 289335
     },
     {
-      "title": "他予回声新团公开PV",
-      "link": "https://search.bilibili.com/all?keyword=%E4%BB%96%E4%BA%88%E5%9B%9E%E5%A3%B0%E6%96%B0%E5%9B%A2%E5%85%AC%E5%BC%80PV",
-      "hot_value": 289365
+      "title": "周杰伦新年单曲MV上线",
+      "link": "https://search.bilibili.com/all?keyword=%E5%91%A8%E6%9D%B0%E4%BC%A6%E6%96%B0%E5%B9%B4%E5%8D%95%E6%9B%B2MV%E4%B8%8A%E7%BA%BF",
+      "hot_value": 289332
     },
     {
-      "title": "盘点2027值得期待的35款游戏",
-      "link": "https://search.bilibili.com/all?keyword=%E7%9B%98%E7%82%B92027%E5%80%BC%E5%BE%97%E6%9C%9F%E5%BE%85%E7%9A%8435%E6%AC%BE%E6%B8%B8%E6%88%8F",
-      "hot_value": 289395
+      "title": "2026年度时刻高燃混剪",
+      "link": "https://search.bilibili.com/all?keyword=2026%E5%B9%B4%E5%BA%A6%E6%97%B6%E5%88%BB%E9%AB%98%E7%87%83%E6%B7%B7%E5%89%AA",
+      "hot_value": 289282
     },
     {
-      "title": "中国好声音但唐诗宋词",
-      "link": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E5%A5%BD%E5%A3%B0%E9%9F%B3%E4%BD%86%E5%94%90%E8%AF%97%E5%AE%8B%E8%AF%8D",
-      "hot_value": 289290
+      "title": "童年国漫高燃混剪",
+      "link": "https://search.bilibili.com/all?keyword=%E7%AB%A5%E5%B9%B4%E5%9B%BD%E6%BC%AB%E9%AB%98%E7%87%83%E6%B7%B7%E5%89%AA",
+      "hot_value": 289304
     },
     {
-      "title": "勇士奇才交易谁赚谁亏",
-      "link": "https://search.bilibili.com/all?keyword=%E5%8B%87%E5%A3%AB%E5%A5%87%E6%89%8D%E4%BA%A4%E6%98%93%E8%B0%81%E8%B5%9A%E8%B0%81%E4%BA%8F",
-      "hot_value": 289318
+      "title": "李蠕蠕的2026年终总结",
+      "link": "https://search.bilibili.com/all?keyword=%E6%9D%8E%E8%A0%95%E8%A0%95%E7%9A%842026%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93",
+      "hot_value": 289416
     },
     {
-      "title": "鸣潮新联邦剧情杂谈",
-      "link": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE%E6%96%B0%E8%81%94%E9%82%A6%E5%89%A7%E6%83%85%E6%9D%82%E8%B0%88",
-      "hot_value": 289397
-    },
-    {
-      "title": "假如孔乙己成为当代程序员",
-      "link": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E5%AD%94%E4%B9%99%E5%B7%B1%E6%88%90%E4%B8%BA%E5%BD%93%E4%BB%A3%E7%A8%8B%E5%BA%8F%E5%91%98",
-      "hot_value": 289258
+      "title": "UP主自制动画爱死亡幽灵",
+      "link": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E8%87%AA%E5%88%B6%E5%8A%A8%E7%94%BB%E7%88%B1%E6%AD%BB%E4%BA%A1%E5%B9%BD%E7%81%B5",
+      "hot_value": 289377
     },
     {
       "title": "UP主自制网页版极限国度",
@@ -150,9 +145,14 @@
       "hot_value": 289386
     },
     {
-      "title": "愤怒的小鸟公测PV",
-      "link": "https://search.bilibili.com/all?keyword=%E6%84%A4%E6%80%92%E7%9A%84%E5%B0%8F%E9%B8%9F%E5%85%AC%E6%B5%8BPV",
-      "hot_value": 289339
+      "title": "切尔诺贝利现在怎么样了",
+      "link": "https://search.bilibili.com/all?keyword=%E5%88%87%E5%B0%94%E8%AF%BA%E8%B4%9D%E5%88%A9%E7%8E%B0%E5%9C%A8%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86",
+      "hot_value": 289378
+    },
+    {
+      "title": "和平精英新神装弦梦之偶PV",
+      "link": "https://search.bilibili.com/all?keyword=%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E6%96%B0%E7%A5%9E%E8%A3%85%E5%BC%A6%E6%A2%A6%E4%B9%8B%E5%81%B6PV",
+      "hot_value": 289414
     }
   ]
 }
