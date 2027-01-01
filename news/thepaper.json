@@ -2,8 +2,23 @@
   "platform": "thepaper",
   "name": "澎湃",
   "emoji": "📰",
-  "updated_at": "2027-01-02T01:14:45+08:00",
+  "updated_at": "2027-01-02T06:48:31+08:00",
   "data": [
+    {
+      "title": "百万“抗癌针”首进国家医保，上海迎来首批获益患者",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34833189",
+      "hot_value": 0
+    },
+    {
+      "title": "澎湃读报｜用新的奋斗书写新的华章，主要央媒元旦献词一览",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34830417",
+      "hot_value": 0
+    },
+    {
+      "title": "个税APP改叫“个人税费”：从“税”到“费”，变的是什么",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34809003",
+      "hot_value": 0
+    },
     {
       "title": "汽车门把手、辅助驾驶两项强制国标今日实施，对消费者和车企意味着什么？",
       "link": "https://www.thepaper.cn/newsDetail_forward_34821929",
@@ -12,6 +27,11 @@
     {
       "title": "安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成",
       "link": "https://www.thepaper.cn/newsDetail_forward_34833005",
+      "hot_value": 0
+    },
+    {
+      "title": "当AI黑手来敲门｜攻击时间按秒计算，一人同时发动数百个攻击！AI自动攻防时代要来了？",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34821506",
       "hot_value": 0
     },
     {
@@ -30,11 +50,6 @@
       "hot_value": 0
     },
     {
-      "title": "百万“抗癌针”首进国家医保，上海迎来首批获益患者",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34833189",
-      "hot_value": 0
-    },
-    {
       "title": "推行“无烟世代”，英国今日起禁止向2009年及以后出生者出售香烟",
       "link": "https://www.thepaper.cn/newsDetail_forward_34832897",
       "hot_value": 0
@@ -45,28 +60,8 @@
       "hot_value": 0
     },
     {
-      "title": "澎湃读报｜用新的奋斗书写新的华章，主要央媒元旦献词一览",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34830417",
-      "hot_value": 0
-    },
-    {
-      "title": "个税APP改叫“个人税费”：从“税”到“费”，变的是什么",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34809003",
-      "hot_value": 0
-    },
-    {
-      "title": "当AI黑手来敲门｜攻击时间按秒计算，一人同时发动数百个攻击！AI自动攻防时代要来了？",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34821506",
-      "hot_value": 0
-    },
-    {
-      "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34832630",
-      "hot_value": 0
-    },
-    {
-      "title": "言短意长｜体检代检乱象，最该堵上“实名制”漏洞",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34830983",
+      "title": "元旦假期多个热门景点“首日即高峰”，一万余名游客登顶泰山共迎新年第一缕阳光",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34834344",
       "hot_value": 0
     },
     {
@@ -80,28 +75,33 @@
       "hot_value": 0
     },
     {
-      "title": "新元启序迎新生，上海多家产科医院迎来首批“元旦宝宝”",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34832508",
-      "hot_value": 0
-    },
-    {
-      "title": "23家文学刊物交出新年第一卷：2027，我们如何找回读者？",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34826292",
-      "hot_value": 0
-    },
-    {
-      "title": "赵家驹：在越野跑里一次次重生",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34824630",
-      "hot_value": 0
-    },
-    {
-      "title": "前瞻2027：党的二十一大召开，人民军队迎建军百年",
-      "link": "https://www.thepaper.cn/newsDetail_forward_34830331",
+      "title": "言短意长｜体检代检乱象，最该堵上“实名制”漏洞",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34830983",
       "hot_value": 0
     },
     {
       "title": "登高“中国扇”、听音乐会，在上海大歌剧院过元旦",
       "link": "https://www.thepaper.cn/newsDetail_forward_34832298",
+      "hot_value": 0
+    },
+    {
+      "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34832630",
+      "hot_value": 0
+    },
+    {
+      "title": "新元启序迎新生，上海多家产科医院迎来首批“元旦宝宝”",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34832508",
+      "hot_value": 0
+    },
+    {
+      "title": "新势力2026销量成绩单：零跑跨过百万辆，小鹏、小米、蔚来均创历史新高",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34834341",
+      "hot_value": 0
+    },
+    {
+      "title": "赵家驹：在越野跑里一次次重生",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34824630",
       "hot_value": 0
     }
   ]
